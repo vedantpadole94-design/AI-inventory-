@@ -1,71 +1,72 @@
-import React, { forwardRef } from 'react';
-import { motion, HTMLMotionProps } from 'framer-motion';
-import { cn } from '../utils';
-import { ease, durations } from '../../lib/motion/presets';
-import { usePrefersReducedMotion } from '../../lib/motion/hooks';
+/**
+ * ═══════════════════════════════════════════════════════════════════
+ * FILE: frontend/src/design-system/components/Button.tsx
+ * ═══════════════════════════════════════════════════════════════════
+ * PURPOSE: Linear/Vercel-style interactive button primitive
+ * WHY: Provides standard interactive states, loading spinners, and
+ *      semantic color variants with micro-hover scale feedback.
+ * USED BY: All forms, tables, modals, and navigation bars
+ * ═══════════════════════════════════════════════════════════════════
+ */
 
-export interface ButtonProps extends Omit<HTMLMotionProps<'button'>, 'children'> {
-  variant?: 'primary' | 'secondary' | 'ghost' | 'danger';
+// ═══════════════════════════════════════════════════════════════════
+// SECTION: Component Definition
+// ═══════════════════════════════════════════════════════════════════
+
+import React from 'react';
+import { motion, HTMLMotionProps } from 'framer-motion';
+import { Loader2 } from 'lucide-react';
+import { cn } from '@/lib/utils';
+
+export interface ButtonProps extends Omit<HTMLMotionProps<"button">, "children"> {
+  variant?: 'primary' | 'secondary' | 'outline' | 'ghost' | 'danger';
   size?: 'sm' | 'md' | 'lg';
-  loading?: boolean;
+  isLoading?: boolean;
   icon?: React.ReactNode;
-  iconPosition?: 'left' | 'right';
-  children?: React.ReactNode;
+  children: React.ReactNode;
 }
 
-export const Button = forwardRef<HTMLButtonElement, ButtonProps>(({
-  className,
+export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(({
   variant = 'primary',
   size = 'md',
-  loading = false,
+  isLoading = false,
   icon,
-  iconPosition = 'left',
   children,
+  className,
   disabled,
   ...props
 }, ref) => {
-  const prefersReduced = usePrefersReducedMotion();
+  const baseStyles = "inline-flex items-center justify-center font-medium rounded-lg transition-colors focus:outline-none focus:ring-2 focus:ring-offset-1 select-none disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer";
 
-  const baseStyles = 'inline-flex items-center justify-center font-medium select-none rounded-[8px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:cursor-not-allowed transition-colors cursor-pointer';
-
-  const variants = {
-    primary: 'bg-accent-primary text-white hover:bg-accent-hover active:bg-indigo-800 focus-visible:ring-accent-primary shadow-xs disabled:bg-muted disabled:text-text-disabled',
-    secondary: 'bg-surface text-text-primary border border-border-default hover:bg-subtle active:bg-muted focus-visible:ring-text-primary shadow-xs disabled:bg-subtle disabled:text-text-disabled disabled:border-border-default',
-    ghost: 'bg-transparent text-text-secondary hover:bg-subtle hover:text-text-primary active:bg-muted focus-visible:ring-text-primary disabled:text-text-disabled',
-    danger: 'bg-semantic-danger text-white hover:bg-red-800 active:bg-red-900 focus-visible:ring-semantic-danger shadow-xs disabled:bg-muted disabled:text-text-disabled',
+  const sizeStyles = {
+    sm: "text-xs px-2.5 py-1.5 gap-1.5",
+    md: "text-sm px-3.5 py-2 gap-2",
+    lg: "text-base px-5 py-2.5 gap-2.5",
   };
 
-  const sizes = {
-    sm: 'text-[13px] h-[32px] px-[12px] gap-[6px]',
-    md: 'text-[14px] h-[38px] px-[16px] gap-[8px]',
-    lg: 'text-[14px] h-[44px] px-[20px] gap-[8px]',
+  const variantStyles = {
+    primary: "bg-[#4F46E5] text-white hover:bg-indigo-700 active:bg-indigo-800 shadow-sm focus:ring-indigo-500",
+    secondary: "bg-zinc-100 text-zinc-900 hover:bg-zinc-200 active:bg-zinc-300 focus:ring-zinc-400",
+    outline: "border border-zinc-300 text-zinc-700 bg-white hover:bg-zinc-50 active:bg-zinc-100 shadow-xs focus:ring-zinc-400",
+    ghost: "text-zinc-600 hover:text-zinc-900 hover:bg-zinc-100 focus:ring-zinc-300",
+    danger: "bg-[#E11D48] text-white hover:bg-rose-700 active:bg-rose-800 shadow-sm focus:ring-rose-500",
   };
-
-  const motionProps = prefersReduced || disabled || loading
-    ? {}
-    : {
-        whileHover: { scale: 1.015 },
-        whileTap: { scale: 0.985 },
-        transition: { duration: durations.instant, ease: ease.soft },
-      };
 
   return (
     <motion.button
       ref={ref}
-      disabled={disabled || loading}
-      className={cn(baseStyles, variants[variant], sizes[size], className)}
-      {...motionProps}
+      whileHover={disabled || isLoading ? {} : { y: -1, scale: 1.05 }}
+      whileTap={disabled || isLoading ? {} : { scale: 0.98 }}
+      className={cn(baseStyles, sizeStyles[size], variantStyles[variant], className)}
+      disabled={disabled || isLoading}
       {...props}
     >
-      {loading ? (
-        <span className="w-4 h-4 border-2 border-current border-t-transparent rounded-full animate-spin inline-block" />
+      {isLoading ? (
+        <Loader2 className="w-4 h-4 animate-spin" />
       ) : (
-        <>
-          {icon && iconPosition === 'left' && <span className="inline-flex shrink-0">{icon}</span>}
-          {children && <span>{children}</span>}
-          {icon && iconPosition === 'right' && <span className="inline-flex shrink-0">{icon}</span>}
-        </>
+        icon && <span className="shrink-0">{icon}</span>
       )}
+      <span>{children}</span>
     </motion.button>
   );
 });

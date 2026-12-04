@@ -1,84 +1,56 @@
-import React from 'react';
-import { cn } from '../utils';
+/**
+ * ═══════════════════════════════════════════════════════════════════
+ * FILE: frontend/src/design-system/components/Card.tsx
+ * ═══════════════════════════════════════════════════════════════════
+ * PURPOSE: Surface card container with optional interactive hover lift
+ * WHY: Foundation of Linear-inspired clean white layout cards.
+ * USED BY: Dashboard KPI cards, chart wrappers, analytic panes
+ * ═══════════════════════════════════════════════════════════════════
+ */
 
-export interface CardProps extends React.HTMLAttributes<HTMLDivElement> {
+import React from 'react';
+import { motion, HTMLMotionProps } from 'framer-motion';
+import { cn } from '@/lib/utils';
+import { cardHover } from '@/lib/motion/presets';
+
+interface CardProps extends HTMLMotionProps<"div"> {
+  hoverEffect?: boolean;
   children: React.ReactNode;
-  gradient?: boolean;
-  accent?: string;
 }
 
 export const Card: React.FC<CardProps> = ({
-  className,
+  hoverEffect = false,
   children,
-  gradient = false,
-  accent,
-  style,
+  className,
   ...props
 }) => {
-  const cardStyle: React.CSSProperties = {
-    ...style,
-    ...(accent
-      ? {
-          background: gradient
-            ? `linear-gradient(135deg, ${accent}08 0%, #FFFFFF 100%)`
-            : undefined,
-        }
-      : gradient
-      ? {
-          background: 'linear-gradient(135deg, rgba(79, 70, 229, 0.03) 0%, #FFFFFF 100%)',
-        }
-      : {}),
-  };
-
   return (
-    <div
-      style={cardStyle}
+    <motion.div
+      variants={hoverEffect ? cardHover : undefined}
+      initial="rest"
+      whileHover={hoverEffect ? "hover" : undefined}
       className={cn(
-        'bg-surface border border-border-default rounded-[12px] shadow-xs overflow-hidden flex flex-col',
-        'transition-[transform,box-shadow,border-color] duration-200 ease-[cubic-bezier(0.4,0,0.2,1)]',
-        'hover:-translate-y-[2px] hover:border-border-strong hover:shadow-md',
+        "surface-card rounded-2xl border border-zinc-200/80 bg-white p-5 shadow-xs transition-shadow duration-200",
         className
       )}
       {...props}
     >
       {children}
-    </div>
+    </motion.div>
   );
 };
 
-export const CardHeader: React.FC<{
-  title?: React.ReactNode;
-  description?: React.ReactNode;
-  action?: React.ReactNode;
-  className?: string;
-  children?: React.ReactNode;
-}> = ({ title, description, action, className, children }) => {
-  if (children) {
-    return <div className={cn('p-[20px] pb-[16px] border-b border-border-default', className)}>{children}</div>;
-  }
-  return (
-    <div className={cn('p-[20px] pb-[16px] border-b border-border-default flex items-start justify-between gap-[16px]', className)}>
-      <div>
-        {title && <h3 className="text-[16px] font-semibold text-text-primary leading-[22px] tracking-tight">{title}</h3>}
-        {description && <p className="text-[13px] text-text-secondary mt-[2px]">{description}</p>}
-      </div>
-      {action && <div className="shrink-0">{action}</div>}
+export const CardHeader: React.FC<{ title: string; subtitle?: string; action?: React.ReactNode; className?: string }> = ({
+  title,
+  subtitle,
+  action,
+  className = ''
+}) => (
+  <div className={cn("flex items-start justify-between mb-4 pb-1", className)}>
+    <div>
+      <h3 className="text-sm font-semibold text-zinc-900 tracking-tight">{title}</h3>
+      {subtitle && <p className="text-xs text-zinc-500 mt-0.5">{subtitle}</p>}
     </div>
-  );
-};
-
-export const CardBody: React.FC<CardProps> = ({ className, children, ...props }) => {
-  return (
-    <div className={cn('p-[20px] flex-1', className)} {...props}>
-      {children}
-    </div>
-  );
-};
-
-export const CardFooter: React.FC<CardProps> = ({ className, children, ...props }) => {
-  return (
-    <div className={cn('p-[16px] px-[20px] bg-subtle/50 border-t border-border-default flex items-center justify-between', className)} {...props}>
-      {children}
-    </div>
-  );
-};
+    {action && <div className="shrink-0">{action}</div>}
+  </div>
+);

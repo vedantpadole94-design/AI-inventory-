@@ -1,53 +1,72 @@
-import { useEffect, useState } from 'react';
-import { animate } from 'framer-motion';
-import { usePrefersReducedMotion } from '../../lib/motion/hooks';
+/**
+ * ═══════════════════════════════════════════════════════════════════
+ * FILE: frontend/src/design-system/motion/CountUp.tsx
+ * ═══════════════════════════════════════════════════════════════════
+ * PURPOSE: Animated Stat Count-Up Component
+ * WHY: Renders KPI figures with a smooth 60fps counting interpolation
+ *      on mount or update, giving the UI an executive polish.
+ * USED BY: Dashboard KPI cards, risk scores, summary widgets
+ * ═══════════════════════════════════════════════════════════════════
+ */
 
-export interface CountUpProps {
-  /** Target number to count up to */
-  to: number;
-  /** Duration in seconds. Default: 1.2 */
+// ═══════════════════════════════════════════════════════════════════
+// SECTION: Component Definition
+// ═══════════════════════════════════════════════════════════════════
+
+import React, { useEffect, useState } from 'react';
+import { motion, useSpring, useTransform } from 'framer-motion';
+
+interface CountUpProps {
+  value: number;
   duration?: number;
-  /** Optional formatter for the value (e.g., currency) */
-  formatter?: (value: number) => string;
-  /** Decimals to show. Default: 0 */
+  prefix?: string;
+  suffix?: string;
   decimals?: number;
-  /** Optional className */
   className?: string;
 }
 
 /**
- * CountUp — Animated number counter.
- * Starts from 0 to target on mount using Motion's animate() with ease.out.
- * Tabular-nums style prevents jitter.
+ * @param {CountUpProps} props - Numeric value, formatting, and duration
+ * @returns {JSX.Element} Animated counting number
+ * @example <CountUp value={1240000} prefix="$" decimals={2} />
  */
-export const CountUp = ({
-  to,
+export const CountUp: React.FC<CountUpProps> = ({
+  value,
   duration = 1.2,
-  formatter = (n) => n.toLocaleString(),
+  prefix = '',
+  suffix = '',
   decimals = 0,
-  className,
-}: CountUpProps) => {
-  const prefersReduced = usePrefersReducedMotion();
-  const [value, setValue] = useState(prefersReduced ? to : 0);
+  className = '',
+}) => {
+  const [displayValue, setDisplayValue] = useState(0);
+
+  const spring = useSpring(0, {
+    duration: duration * 1000,
+    bounce: 0,
+  });
+
+  const formatted = useTransform(spring, (latest) => {
+    return latest.toFixed(decimals);
+  });
 
   useEffect(() => {
-    if (prefersReduced) {
-      setValue(to);
-      return;
-    }
+    spring.set(value);
+  }, [value, spring]);
 
-    const controls = animate(0, to, {
-      duration,
-      ease: [0.22, 1, 0.36, 1],
-      onUpdate: (latest) => setValue(latest),
+  useEffect(() => {
+    return formatted.on("change", (latest) => {
+      setDisplayValue(Number(latest));
     });
+  }, [formatted]);
 
-    return () => controls.stop();
-  }, [to, duration, prefersReduced]);
+  const formattedString = new Intl.NumberFormat('en-US', {
+    minimumFractionDigits: decimals,
+    maximumFractionDigits: decimals,
+  }).format(displayValue);
 
   return (
-    <span className={className} style={{ fontVariantNumeric: 'tabular-nums' }}>
-      {formatter(Number(value.toFixed(decimals)))}
+    <span className={`font-mono tabular-nums ${className}`}>
+      {prefix}{formattedString}{suffix}
     </span>
   );
 };

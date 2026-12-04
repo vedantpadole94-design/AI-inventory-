@@ -1,100 +1,61 @@
+/**
+ * ═══════════════════════════════════════════════════════════════════
+ * FILE: frontend/tailwind.config.js
+ * ═══════════════════════════════════════════════════════════════════
+ * PURPOSE: Tailwind CSS design system tokens and theme configuration
+ * WHY: Enforces the exact Linear/Vercel/Stripe-inspired aesthetic:
+ *      #FAFAF9 bg, #FFFFFF surface, #4F46E5 primary indigo, #059669 emerald,
+ *      #2563EB blue, #E11D48 rose, with Inter and JetBrains Mono typography.
+ * USED BY: Tailwind CSS build process, all UI styling
+ * ═══════════════════════════════════════════════════════════════════
+ */
+
 /** @type {import('tailwindcss').Config} */
 export default {
   content: [
-    './index.html',
-    './src/**/*.{js,ts,jsx,tsx}',
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
   ],
-  darkMode: 'class',
   theme: {
     extend: {
       colors: {
-        canvas: '#FAFAF9',
-        surface: '#FFFFFF',
-        subtle: '#F5F5F4',
-        muted: '#E7E5E4',
-        border: {
-          default: '#E7E5E4',
-          strong: '#D6D3D1',
+        background: "#FAFAF9",
+        surface: "#FFFFFF",
+        primary: {
+          50: "#EEF2FF",
+          100: "#E0E7FF",
+          500: "#6366F1",
+          600: "#4F46E5",
+          700: "#4338CA",
         },
-        text: {
-          primary: '#18181B',
-          secondary: '#52525B',
-          tertiary: '#71717A',
-          disabled: '#A1A1AA',
+        emerald: {
+          DEFAULT: "#059669",
+          50: "#ECFDF5",
+          500: "#10B981",
+          600: "#059669",
         },
-        accent: {
-          primary: '#4F46E5',    // Indigo 600
-          hover: '#4338CA',      // Indigo 700
-          subtle: '#EEF2FF',     // Indigo 50
-          glow: '#6366F1',       // Indigo 500
-          light: '#C7D2FE',      // Indigo 200
+        brandBlue: {
+          DEFAULT: "#2563EB",
+          50: "#EFF6FF",
+          500: "#3B82F6",
+          600: "#2563EB",
         },
-        feature: {
-          dashboard: '#4F46E5',   // Indigo
-          suppliers: '#059669',   // Emerald
-          orders: '#2563EB',      // Blue
-          inventory: '#D97706',   // Amber
-          customers: '#DB2777',   // Pink
-          analytics: '#0D9488',   // Teal
-          forecasting: '#7C3AED', // Violet
-          risk: '#E11D48',        // Rose
-          copilot: '#6366F1',     // Indigo-light
-          settings: '#475569',    // Slate
+        rose: {
+          DEFAULT: "#E11D48",
+          50: "#FFF1F2",
+          500: "#F43F5E",
+          600: "#E11D48",
         },
-        domain: {
-          teal: '#0D9488',
-          'teal-bg': '#F0FDFA',
-          violet: '#7C3AED',
-          'violet-bg': '#F5F3FF',
-          rose: '#E11D48',
-          'rose-bg': '#FFF1F2',
-          amber: '#D97706',
-          'amber-bg': '#FFFBEB',
-          emerald: '#059669',
-          'emerald-bg': '#ECFDF5',
-          sky: '#0284C7',
-          'sky-bg': '#F0F9FF',
-        },
-        semantic: {
-          success: '#15803D',
-          'success-bg': '#F0FDF4',
-          warning: '#B45309',
-          'warning-bg': '#FFFBEB',
-          danger: '#B91C1C',
-          'danger-bg': '#FEF2F2',
-          info: '#0E7490',
-          'info-bg': '#ECFEFF',
-        },
-      },
-      backgroundImage: {
-        'hero-gradient': 'linear-gradient(135deg, #EEF2FF 0%, #FAFAF9 60%, #F0FDFA 100%)',
-      },
-      boxShadow: {
-        'xs': '0 1px 2px 0 rgb(0 0 0 / 0.04)',
-        'sm': '0 1px 3px 0 rgb(0 0 0 / 0.06), 0 1px 2px -1px rgb(0 0 0 / 0.04)',
-        'md': '0 4px 6px -1px rgb(0 0 0 / 0.06), 0 2px 4px -2px rgb(0 0 0 / 0.04)',
-        'lg': '0 10px 15px -3px rgb(0 0 0 / 0.08), 0 4px 6px -4px rgb(0 0 0 / 0.04)',
-      },
-      borderRadius: {
-        sm: '6px',
-        md: '8px',
-        lg: '12px',
-        xl: '16px',
       },
       fontFamily: {
-        sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
-        mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'monospace'],
+        sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+        mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'monospace'],
       },
-      fontSize: {
-        'display': ['32px', { lineHeight: '40px', letterSpacing: '-0.02em', fontWeight: '600' }],
-        'h1': ['24px', { lineHeight: '32px', letterSpacing: '-0.01em', fontWeight: '600' }],
-        'h2': ['20px', { lineHeight: '28px', letterSpacing: '-0.01em', fontWeight: '600' }],
-        'h3': ['16px', { lineHeight: '24px', letterSpacing: '0', fontWeight: '600' }],
-        'body': ['14px', { lineHeight: '20px', letterSpacing: '0', fontWeight: '400' }],
-        'body-strong': ['14px', { lineHeight: '20px', letterSpacing: '0', fontWeight: '500' }],
-        'small': ['13px', { lineHeight: '18px', letterSpacing: '0', fontWeight: '400' }],
-        'caption': ['12px', { lineHeight: '16px', letterSpacing: '0.01em', fontWeight: '500' }],
-        'mono': ['13px', { lineHeight: '20px', letterSpacing: '0', fontWeight: '400' }],
+      boxShadow: {
+        'subtle': '0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.05)',
+        'card': '0 4px 6px -1px rgba(0, 0, 0, 0.04), 0 2px 4px -2px rgba(0, 0, 0, 0.04)',
+        'premium': '0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.04)',
+        'modal': '0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1)',
       },
     },
   },

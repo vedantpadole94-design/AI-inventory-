@@ -1,48 +1,37 @@
-version: '3.8'
+# ═══════════════════════════════════════════════════════════════════
+# FILE: docker-compose.yml
+# ═══════════════════════════════════════════════════════════════════
+# PURPOSE: Multi-container production orchestration for SmartProcure AI
+# WHY: Starts both FastAPI backend and React frontend with unified networking.
+# USED BY: docker compose up --build
+# ═══════════════════════════════════════════════════════════════════
 
 services:
-  db:
-    image: postgres:15-alpine
-    environment:
-      POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: postgres
-      POSTGRES_DB: procurement
-    ports:
-      - "5432:5432"
-    volumes:
-      - postgres_data:/var/lib/postgresql/data
-
-  redis:
-    image: redis:7-alpine
-    ports:
-      - "6379:6379"
-
   backend:
-    build: 
+    build:
       context: ./backend
+      dockerfile: Dockerfile
+    container_name: smartprocure-backend
     ports:
       - "8000:8000"
     environment:
-      - POSTGRES_SERVER=db
-      - REDIS_URL=redis://redis:6379/0
-    depends_on:
-      - db
-      - redis
+      DATABASE_URL: ${DATABASE_URL:-sqlite:////workspace/smartprocure.db}
+      NVIDIA_API_KEY: ${NVIDIA_API_KEY:-}
+      SECRET_KEY: ${SECRET_KEY:?Set SECRET_KEY in your local environment or .env file}
+      ENVIRONMENT: ${ENVIRONMENT:-development}
+      DEMO_MODE: ${DEMO_MODE:-true}
     volumes:
-      - ./backend:/app
+      - ./backend/data:/workspace/backend/data
+      - ./smartprocure.db:/workspace/smartprocure.db
+    restart: unless-stopped
 
   frontend:
     build:
       context: ./frontend
+      dockerfile: Dockerfile
+    container_name: smartprocure-frontend
     ports:
-      - "3000:3000"
-    volumes:
-      - ./frontend:/app
-      - /app/node_modules
-    environment:
-      - CHOKIDAR_USEPOLLING=true
+      - "3000:80"
     depends_on:
       - backend
-
-volumes:
-  postgres_data:
+    restart: unless-stopped

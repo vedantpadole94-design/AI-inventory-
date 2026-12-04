@@ -1,45 +1,76 @@
+/**
+ * ═══════════════════════════════════════════════════════════════════
+ * FILE: frontend/src/store/authStore.ts
+ * ═══════════════════════════════════════════════════════════════════
+ * PURPOSE: Global Authentication and RBAC Zustand Store
+ * WHY: Maintains current session identity, JWT access tokens, active role,
+ *      and session persistence without storing any passwords in frontend code.
+ * ═══════════════════════════════════════════════════════════════════
+ */
+
 import { create } from 'zustand';
-import { UserAccount, mockUsers } from '../data/mockData';
+import { User, UserRole } from '@/types';
+import { authApi } from '@/services/api';
 
 interface AuthState {
-  user: UserAccount | null;
+  user: User | null;
+  token: string | null;
   isAuthenticated: boolean;
-  login: (email: string, password?: string) => boolean;
-  demoLogin: (role?: 'admin' | 'demo' | 'analyst') => void;
-  logout: () => void;
+  isLoading: boolean;
+  setAuth: (user: User, token: string) => void;
+  logout: () => Promise<void>;
+  checkAuth: () => Promise<void>;
+  switchDemoRole: (role: UserRole) => Promise<void>;
 }
 
-export const useAuthStore = create<AuthState>((set) => ({
-  user: mockUsers[1], // Default to Demo Evaluator so the reviewer can explore immediately or test login
-  isAuthenticated: true,
+export const useAuthStore = create<AuthState>((set, get) => ({
+  user: null,
+  token: localStorage.getItem('smartprocure_token'),
+  isAuthenticated: !!localStorage.getItem('smartprocure_token'),
+  isLoading: true,
 
-  login: (email: string) => {
-    const found = mockUsers.find((u) => u.email.toLowerCase() === email.toLowerCase());
-    if (found) {
-      set({ user: found, isAuthenticated: true });
-      return true;
+  setAuth: (user: User, token: string) => {
+    localStorage.setItem('smartprocure_token', token);
+    set({ user, token, isAuthenticated: true, isLoading: false });
+  },
+
+  logout: async () => {
+    const token = localStorage.getItem('smartprocure_token');
+    if (token) {
+      try {
+        await authApi.logout();
+      } catch {
+        // Ignore network errors on logout cleanup
+      }
     }
-    // Allow any enterprise email for testing
-    const fallbackUser: UserAccount = {
-      id: `USR-${Date.now()}`,
-      email,
-      name: email.split('@')[0].replace('.', ' ').replace(/\b\w/g, (c) => c.toUpperCase()),
-      role: 'Procurement Manager',
-    };
-    set({ user: fallbackUser, isAuthenticated: true });
-    return true;
+    localStorage.removeItem('smartprocure_token');
+    set({ user: null, token: null, isAuthenticated: false, isLoading: false });
   },
 
-  demoLogin: (role = 'demo') => {
-    const userMap = {
-      admin: mockUsers[0],
-      demo: mockUsers[1],
-      analyst: mockUsers[2],
-    };
-    set({ user: userMap[role] || mockUsers[1], isAuthenticated: true });
+  checkAuth: async () => {
+    const token = localStorage.getItem('smartprocure_token');
+    if (!token) {
+      set({ user: null, isAuthenticated: false, isLoading: false });
+      return;
+    }
+
+    try {
+      const user = await authApi.getMe();
+      set({ user, isAuthenticated: true, isLoading: false });
+    } catch {
+      localStorage.removeItem('smartprocure_token');
+      set({ user: null, token: null, isAuthenticated: false, isLoading: false });
+    }
   },
 
-  logout: () => {
-    set({ user: null, isAuthenticated: false });
+  switchDemoRole: async (role: UserRole) => {
+    set({ isLoading: true });
+    try {
+      const res = await authApi.demoLogin(role);
+      get().setAuth(res.user, res.access_token);
+    } catch (err) {
+      set({ isLoading: false });
+      throw err;
+    }
   },
 }));

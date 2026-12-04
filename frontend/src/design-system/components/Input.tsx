@@ -1,67 +1,60 @@
-import React, { forwardRef } from 'react';
-import { cn } from '../utils';
+/**
+ * ═══════════════════════════════════════════════════════════════════
+ * FILE: frontend/src/design-system/components/Input.tsx
+ * ═══════════════════════════════════════════════════════════════════
+ * PURPOSE: Text input primitive with label, icon, and error states
+ * WHY: Provides consistent typography, focus rings, and validation styling.
+ * USED BY: Filter bars, modals, settings form, authentication screens
+ * ═══════════════════════════════════════════════════════════════════
+ */
 
-export interface InputProps extends Omit<React.InputHTMLAttributes<HTMLInputElement>, 'prefix'> {
+import React from 'react';
+import { cn } from '@/lib/utils';
+
+export interface InputProps extends React.InputHTMLAttributes<HTMLInputElement> {
   label?: string;
-  hint?: string;
   error?: string;
-  prefix?: React.ReactNode;
-  suffix?: React.ReactNode;
+  icon?: React.ReactNode;
 }
 
-export const Input = forwardRef<HTMLInputElement, InputProps>(({
-  className,
+export const Input = React.forwardRef<HTMLInputElement, InputProps>(({
   label,
-  hint,
   error,
-  prefix,
-  suffix,
-  disabled,
+  icon,
+  className,
   id,
   ...props
 }, ref) => {
   const inputId = id || (label ? label.toLowerCase().replace(/\s+/g, '-') : undefined);
 
   return (
-    <div className="w-full flex flex-col gap-[6px]">
+    <div className="w-full space-y-1.5">
       {label && (
-        <label htmlFor={inputId} className="text-[13px] font-medium text-text-primary select-none flex items-center justify-between">
-          <span>{label}</span>
+        <label htmlFor={inputId} className="block text-xs font-medium text-zinc-700">
+          {label}
         </label>
       )}
-      <div className={cn(
-        'relative flex items-center bg-white border rounded-[8px] shadow-xs transition-colors duration-150',
-        error ? 'border-semantic-danger focus-within:ring-2 focus-within:ring-semantic-danger/20' : 'border-border-default focus-within:border-accent-primary focus-within:ring-2 focus-within:ring-accent-primary/10',
-        disabled && 'bg-subtle cursor-not-allowed opacity-75'
-      )}>
-        {prefix && (
-          <div className="pl-[12px] flex items-center pointer-events-none text-text-tertiary">
-            {prefix}
+      <div className="relative rounded-lg shadow-2xs">
+        {icon && (
+          <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-zinc-400">
+            {icon}
           </div>
         )}
         <input
           ref={ref}
           id={inputId}
-          disabled={disabled}
           className={cn(
-            'w-full h-[38px] px-[12px] text-[14px] text-text-primary placeholder:text-text-disabled bg-transparent outline-none disabled:cursor-not-allowed',
-            prefix ? 'pl-[8px]' : '',
-            suffix ? 'pr-[8px]' : '',
+            "block w-full rounded-lg border border-zinc-200 bg-white px-3.5 py-2 text-sm text-zinc-900 placeholder:text-zinc-400 transition-colors focus:border-indigo-600 focus:outline-none focus:ring-1 focus:ring-indigo-600 disabled:cursor-not-allowed disabled:bg-zinc-50 disabled:text-zinc-400",
+            icon && "pl-9",
+            error && "border-rose-500 focus:border-rose-500 focus:ring-rose-500",
             className
           )}
           {...props}
         />
-        {suffix && (
-          <div className="pr-[12px] flex items-center text-text-tertiary">
-            {suffix}
-          </div>
-        )}
       </div>
-      {error ? (
-        <p className="text-[12px] text-semantic-danger font-normal">{error}</p>
-      ) : hint ? (
-        <p className="text-[12px] text-text-tertiary font-normal">{hint}</p>
-      ) : null}
+      {error && (
+        <p className="text-xs text-rose-600 mt-1 font-medium">{error}</p>
+      )}
     </div>
   );
 });
