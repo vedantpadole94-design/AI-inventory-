@@ -1,0 +1,6 @@
+id,supplier_id,supplier_name,item_name,quantity,total_usd,status,order_date,expected_delivery
+1,1,Apex Silicon Technologies,3nm FinFET Wafer Cartridge,450,315000.0,Delivered,2026-09-24T19:54:25.222016,2026-10-14T19:54:25.222023
+2,2,Nordic Precision Metals,Aircraft Grade Titanium Ingot,120,168000.0,Shipped,2026-10-09T19:54:25.222040,2026-10-23T19:54:25.222041
+3,3,Shenzhen Micro-Optics Corp,Infrared Lidar Sensor Array,800,96000.0,Processing,2026-10-15T19:54:25.222048,2026-11-06T19:54:25.222049
+4,4,Bavarian Dynamic Motors,High-Torque Servo Actuator Module,300,285000.0,Pending,2026-10-18T19:54:25.222054,2026-10-30T19:54:25.222054
+5,5,Pacific Polymer Packaging,ESD Protective Composite Trays,5000,35000.0,Delayed,2026-09-29T19:54:25.222059,2026-10-16T19:54:25.222059

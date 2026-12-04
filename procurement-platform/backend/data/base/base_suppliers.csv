@@ -1,0 +1,7 @@
+id,name,country_code,industry,tier,quality_score,delivery_score,risk_level,spend_usd,lead_time_days,status,contact_email,created_at
+1,Apex Silicon Technologies,TW,Semiconductors,Tier 1,96.4,94.2,Low,1240000.0,21,Active,supply@apexsilicon.tw,2026-10-19T19:54:25.216315
+2,Nordic Precision Metals,SE,Raw Materials,Tier 1,98.1,91.5,Low,890000.0,14,Active,orders@nordicprecision.se,2026-10-19T19:54:25.216317
+3,Shenzhen Micro-Optics Corp,CN,Electronics,Tier 2,89.5,83.0,Medium,620000.0,28,Active,b2b@sz-microoptics.com,2026-10-19T19:54:25.216317
+4,Bavarian Dynamic Motors,DE,Mechanical,Tier 1,97.0,96.8,Low,1450000.0,12,Active,sales@bavarian-motors.de,2026-10-19T19:54:25.216318
+5,Pacific Polymer Packaging,VN,Packaging,Tier 2,84.2,78.5,High,310000.0,35,Active,contact@pacificpolymer.vn,2026-10-19T19:54:25.216318
+6,Solaria Rare Earth Elements,AU,Raw Materials,Tier 2,93.8,89.0,Medium,780000.0,24,Active,procurement@solariaree.com.au,2026-10-19T19:54:25.216318

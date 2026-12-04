@@ -1,0 +1,43 @@
+services:
+  - type: web
+    name: smartprocure-api
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    plan: starter
+    healthCheckPath: /health
+    autoDeploy: false
+    disk:
+      name: smartprocure-uploads
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: DEMO_MODE
+        value: "false"
+      - key: ENABLE_API_DOCS
+        value: "false"
+      - key: UPLOAD_DIR
+        value: /var/data/uploads
+      - key: SEED_SYNTHETIC_DATA
+        value: "true"
+      - key: SEED_DEMO_USERS
+        value: "true"
+      - key: DATABASE_URL
+        sync: false
+      - key: SECRET_KEY
+        generateValue: true
+      - key: FRONTEND_URL
+        sync: false
+      - key: CORS_ORIGINS
+        sync: false
+      - key: OWNER_INITIAL_PASSWORD
+        sync: false
+      - key: MANAGER_DEMO_PASSWORD
+        sync: false
+      - key: ANALYST_DEMO_PASSWORD
+        sync: false
+      - key: WORKER_DEMO_PASSWORD
+        sync: false

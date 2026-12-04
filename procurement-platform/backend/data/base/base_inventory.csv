@@ -1,0 +1,8 @@
+id,item_name,stock_level,reorder_point,unit_price,category,warehouse_location,status,updated_at
+1,3nm FinFET Wafer Cartridge,340,100,700.0,Electronics,Warehouse A-01,In Stock,2026-10-19T19:54:25.225236
+2,Aircraft Grade Titanium Ingot,42,50,1400.0,Raw Materials,Warehouse B-12,Reorder Required,2026-10-19T19:54:25.225238
+3,Infrared Lidar Sensor Array,125,200,120.0,Electronics,Warehouse A-08,Low Stock,2026-10-19T19:54:25.225238
+4,High-Torque Servo Actuator Module,180,80,950.0,Mechanical,Warehouse C-03,In Stock,2026-10-19T19:54:25.225238
+5,ESD Protective Composite Trays,1200,1500,7.0,Packaging,Warehouse D-05,Low Stock,2026-10-19T19:54:25.225238
+6,Lithium Hexafluorophosphate (Battery Salt),60,80,2200.0,Chemicals,Hazmat Bay 2,Low Stock,2026-10-19T19:54:25.225239
+7,Oxygen-Free High Conductivity Copper Bar,410,120,350.0,Raw Materials,Warehouse B-04,In Stock,2026-10-19T19:54:25.225239

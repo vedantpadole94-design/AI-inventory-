@@ -1,0 +1,61 @@
+id,item_name,supplier_id,commodity,stock_level,available_stock,reserved_quantity,avg_daily_demand,reorder_point,reorder_quantity,unit_price,category,warehouse_location,status,updated_at
+1,3nm FinFET Wafer Cartridge,1,Semiconductor Silicon,172,105,67,7.1,100,200,700.0,Electronics,Warehouse A-01,Healthy,2026-11-29 09:00:00+00:00
+2,Aircraft Grade Titanium Ingot,2,Titanium Alloy Ingot,164,157,7,3.6,50,100,1400.0,Raw Materials,Warehouse B-12,Healthy,2026-12-01 06:00:00+00:00
+3,Infrared Lidar Sensor Array,3,Optical Quartz Glass,292,269,23,14.3,200,400,120.0,Electronics,Warehouse A-08,Healthy,2026-11-26 20:00:00+00:00
+4,High-Torque Servo Actuator Module,4,Stainless Steel 316L,151,142,9,5.7,80,160,950.0,Mechanical,Warehouse C-03,Healthy,2026-11-27 21:00:00+00:00
+5,ESD Protective Composite Trays,5,Polyimide Film,1024,931,93,107.1,1500,3000,7.0,Packaging,Warehouse D-05,Low Stock,2026-11-29 14:00:00+00:00
+6,Lithium Hexafluorophosphate Salt,6,Lithium Carbonate,0,0,0,5.7,80,160,2200.0,Chemicals,Hazmat Bay 2,Out of Stock,2026-11-30 12:00:00+00:00
+7,OFHC Copper Busbar,7,Copper Cathode,479,461,18,8.6,120,240,350.0,Raw Materials,Warehouse B-04,Healthy,2026-11-28 17:00:00+00:00
+8,Nickel Cathode Grade-1 SKU-08,8,Nickel Cathode,401,351,50,21.3,298,596,890.0,Raw Materials,Warehouse A-09,Healthy,2026-11-26 14:00:00+00:00
+9,Carbon Fiber Tow Grade-2 SKU-09,9,Carbon Fiber Tow,806,688,118,13.9,194,388,730.0,Packaging,Warehouse B-10,Healthy,2026-11-29 12:00:00+00:00
+10,Silicon Carbide Wafer Grade-3 SKU-10,10,Silicon Carbide Wafer,1167,1158,9,16.6,232,464,212.5,Semiconductors,Warehouse C-11,Healthy,2026-11-27 05:00:00+00:00
+11,Polyimide Film Grade-4 SKU-11,11,Polyimide Film,35,15,20,21.0,294,588,340.0,Packaging,Warehouse D-12,Critical,2026-11-27 20:00:00+00:00
+12,Gallium Nitride Substrate Grade-1 SKU-12,12,Gallium Nitride Substrate,855,833,22,11.6,163,326,295.0,Electronics,Warehouse A-13,Healthy,2026-11-28 01:00:00+00:00
+13,Industrial Epoxy Resin Grade-2 SKU-13,13,Industrial Epoxy Resin,628,627,1,6.9,96,192,170.0,Chemicals,Warehouse B-14,Healthy,2026-12-01 05:00:00+00:00
+14,Optical Quartz Glass Grade-3 SKU-14,14,Optical Quartz Glass,82,73,9,12.4,173,346,410.0,Electronics,Warehouse C-15,Critical,2026-11-28 22:00:00+00:00
+15,Stainless Steel 316L Grade-4 SKU-15,15,Stainless Steel 316L,869,862,7,18.0,252,504,157.5,Mechanical,Warehouse D-16,Healthy,2026-11-28 01:00:00+00:00
+16,Lithium Carbonate Grade-1 SKU-16,16,Lithium Carbonate,223,193,30,20.0,280,560,925.0,Chemicals,Warehouse A-17,Low Stock,2026-11-29 19:00:00+00:00
+17,Semiconductor Silicon Grade-2 SKU-17,17,Semiconductor Silicon,1590,1511,79,15.4,215,430,140.0,Semiconductors,Warehouse B-18,Healthy,2026-11-30 05:00:00+00:00
+18,Copper Cathode Grade-3 SKU-18,18,Copper Cathode,803,794,9,5.0,70,140,482.5,Raw Materials,Warehouse C-01,Healthy,2026-11-27 16:00:00+00:00
+19,High Purity Aluminum Grade-4 SKU-19,19,High Purity Aluminum,329,304,25,15.6,218,436,121.0,Raw Materials,Warehouse D-02,Healthy,2026-11-28 09:00:00+00:00
+20,Rare Earth Neodymium Grade-1 SKU-20,20,Rare Earth Neodymium,281,260,21,11.5,161,322,3600.0,Raw Materials,Warehouse A-03,Healthy,2026-11-30 14:00:00+00:00
+21,Titanium Alloy Ingot Grade-2 SKU-21,21,Titanium Alloy Ingot,520,457,63,18.6,261,522,1225.0,Raw Materials,Warehouse B-04,Healthy,2026-11-26 15:00:00+00:00
+22,Cobalt Sulfate Grade-3 SKU-22,22,Cobalt Sulfate,727,675,52,20.6,288,576,1560.0,Chemicals,Warehouse C-05,Healthy,2026-11-28 10:00:00+00:00
+23,Nickel Cathode Grade-4 SKU-23,23,Nickel Cathode,1814,1662,152,19.4,271,542,890.0,Raw Materials,Warehouse D-06,Healthy,2026-11-26 15:00:00+00:00
+24,Carbon Fiber Tow Grade-1 SKU-24,24,Carbon Fiber Tow,975,927,48,20.1,281,562,730.0,Packaging,Warehouse A-07,Healthy,2026-11-28 03:00:00+00:00
+25,Silicon Carbide Wafer Grade-2 SKU-25,25,Silicon Carbide Wafer,282,250,32,14.6,204,408,212.5,Semiconductors,Warehouse B-08,Healthy,2026-11-27 09:00:00+00:00
+26,Polyimide Film Grade-3 SKU-26,26,Polyimide Film,262,220,42,14.7,206,412,340.0,Packaging,Warehouse C-09,Healthy,2026-11-29 22:00:00+00:00
+27,Gallium Nitride Substrate Grade-4 SKU-27,27,Gallium Nitride Substrate,128,115,13,12.3,172,344,295.0,Electronics,Warehouse D-10,Low Stock,2026-11-26 21:00:00+00:00
+28,Industrial Epoxy Resin Grade-1 SKU-28,28,Industrial Epoxy Resin,633,626,7,15.5,217,434,170.0,Chemicals,Warehouse A-11,Healthy,2026-11-29 21:00:00+00:00
+29,Optical Quartz Glass Grade-2 SKU-29,29,Optical Quartz Glass,265,265,0,12.9,180,360,410.0,Electronics,Warehouse B-12,Healthy,2026-12-01 05:00:00+00:00
+30,Stainless Steel 316L Grade-3 SKU-30,30,Stainless Steel 316L,164,150,14,11.5,161,322,157.5,Mechanical,Warehouse C-13,Healthy,2026-11-28 04:00:00+00:00
+31,Lithium Carbonate Grade-4 SKU-31,31,Lithium Carbonate,252,235,17,9.2,129,258,925.0,Chemicals,Warehouse D-14,Healthy,2026-11-30 22:00:00+00:00
+32,Semiconductor Silicon Grade-1 SKU-32,32,Semiconductor Silicon,18,18,0,19.2,269,538,140.0,Semiconductors,Warehouse A-15,Critical,2026-11-29 11:00:00+00:00
+33,Copper Cathode Grade-2 SKU-33,33,Copper Cathode,421,415,6,14.6,204,408,482.5,Raw Materials,Warehouse B-16,Healthy,2026-11-29 02:00:00+00:00
+34,High Purity Aluminum Grade-3 SKU-34,34,High Purity Aluminum,1336,1220,116,18.6,260,520,121.0,Raw Materials,Warehouse C-17,Healthy,2026-11-29 06:00:00+00:00
+35,Rare Earth Neodymium Grade-4 SKU-35,35,Rare Earth Neodymium,291,291,0,18.9,264,528,3600.0,Raw Materials,Warehouse D-18,Healthy,2026-11-27 23:00:00+00:00
+36,Titanium Alloy Ingot Grade-1 SKU-36,36,Titanium Alloy Ingot,752,752,0,10.3,144,288,1225.0,Raw Materials,Warehouse A-01,Healthy,2026-11-30 21:00:00+00:00
+37,Cobalt Sulfate Grade-2 SKU-37,37,Cobalt Sulfate,197,173,24,11.3,158,316,1560.0,Chemicals,Warehouse B-02,Healthy,2026-12-01 06:00:00+00:00
+38,Nickel Cathode Grade-3 SKU-38,38,Nickel Cathode,645,626,19,18.6,261,522,890.0,Raw Materials,Warehouse C-03,Healthy,2026-11-30 09:00:00+00:00
+39,Carbon Fiber Tow Grade-4 SKU-39,39,Carbon Fiber Tow,0,0,0,8.3,116,232,730.0,Packaging,Warehouse D-04,Out of Stock,2026-11-26 20:00:00+00:00
+40,Silicon Carbide Wafer Grade-1 SKU-40,40,Silicon Carbide Wafer,617,613,4,9.3,130,260,212.5,Semiconductors,Warehouse A-05,Healthy,2026-11-29 03:00:00+00:00
+41,Polyimide Film Grade-2 SKU-41,41,Polyimide Film,1256,1196,60,21.2,297,594,340.0,Packaging,Warehouse B-06,Healthy,2026-12-01 11:00:00+00:00
+42,Gallium Nitride Substrate Grade-3 SKU-42,42,Gallium Nitride Substrate,311,310,1,8.4,117,234,295.0,Electronics,Warehouse C-07,Healthy,2026-11-29 12:00:00+00:00
+43,Industrial Epoxy Resin Grade-4 SKU-43,43,Industrial Epoxy Resin,812,798,14,7.5,105,210,170.0,Chemicals,Warehouse D-08,Healthy,2026-11-27 07:00:00+00:00
+44,Optical Quartz Glass Grade-1 SKU-44,44,Optical Quartz Glass,89,88,1,17.4,244,488,410.0,Electronics,Warehouse A-09,Critical,2026-11-27 19:00:00+00:00
+45,Stainless Steel 316L Grade-2 SKU-45,45,Stainless Steel 316L,49,48,1,4.7,66,132,157.5,Mechanical,Warehouse B-10,Low Stock,2026-11-26 13:00:00+00:00
+46,Lithium Carbonate Grade-3 SKU-46,46,Lithium Carbonate,93,71,22,9.2,129,258,925.0,Chemicals,Warehouse C-11,Low Stock,2026-11-30 12:00:00+00:00
+47,Semiconductor Silicon Grade-4 SKU-47,47,Semiconductor Silicon,522,485,37,15.1,211,422,140.0,Semiconductors,Warehouse D-12,Healthy,2026-11-30 14:00:00+00:00
+48,Copper Cathode Grade-1 SKU-48,48,Copper Cathode,437,391,46,10.3,144,288,482.5,Raw Materials,Warehouse A-13,Healthy,2026-11-30 17:00:00+00:00
+49,High Purity Aluminum Grade-2 SKU-49,49,High Purity Aluminum,1052,1004,48,17.1,240,480,121.0,Raw Materials,Warehouse B-14,Healthy,2026-11-30 05:00:00+00:00
+50,Rare Earth Neodymium Grade-3 SKU-50,50,Rare Earth Neodymium,525,517,8,18.1,253,506,3600.0,Raw Materials,Warehouse C-15,Healthy,2026-11-29 09:00:00+00:00
+51,Titanium Alloy Ingot Grade-4 SKU-51,51,Titanium Alloy Ingot,176,161,15,14.2,199,398,1225.0,Raw Materials,Warehouse D-16,Low Stock,2026-11-29 11:00:00+00:00
+52,Cobalt Sulfate Grade-1 SKU-52,52,Cobalt Sulfate,285,235,50,13.4,188,376,1560.0,Chemicals,Warehouse A-17,Healthy,2026-11-29 04:00:00+00:00
+53,Nickel Cathode Grade-2 SKU-53,53,Nickel Cathode,1527,1527,0,15.6,219,438,890.0,Raw Materials,Warehouse B-18,Healthy,2026-11-26 20:00:00+00:00
+54,Carbon Fiber Tow Grade-3 SKU-54,54,Carbon Fiber Tow,759,759,0,16.9,236,472,730.0,Packaging,Warehouse C-01,Healthy,2026-11-28 11:00:00+00:00
+55,Silicon Carbide Wafer Grade-4 SKU-55,55,Silicon Carbide Wafer,92,49,43,19.8,277,554,212.5,Semiconductors,Warehouse D-02,Critical,2026-11-29 09:00:00+00:00
+56,Polyimide Film Grade-1 SKU-56,56,Polyimide Film,657,649,8,6.8,95,190,340.0,Packaging,Warehouse A-03,Healthy,2026-11-27 04:00:00+00:00
+57,Gallium Nitride Substrate Grade-2 SKU-57,57,Gallium Nitride Substrate,88,86,2,5.7,80,160,295.0,Electronics,Warehouse B-04,Healthy,2026-11-26 19:00:00+00:00
+58,Industrial Epoxy Resin Grade-3 SKU-58,58,Industrial Epoxy Resin,528,509,19,12.4,174,348,170.0,Chemicals,Warehouse C-05,Healthy,2026-11-28 14:00:00+00:00
+59,Optical Quartz Glass Grade-4 SKU-59,59,Optical Quartz Glass,462,386,76,8.5,119,238,410.0,Electronics,Warehouse D-06,Healthy,2026-11-29 10:00:00+00:00
+60,Stainless Steel 316L Grade-1 SKU-60,60,Stainless Steel 316L,1113,1110,3,7.6,106,212,157.5,Mechanical,Warehouse A-07,Healthy,2026-11-29 19:00:00+00:00

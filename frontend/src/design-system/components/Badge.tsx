@@ -1,52 +1,53 @@
-import React from 'react';
-import { cn } from '../utils';
+/**
+ * ═══════════════════════════════════════════════════════════════════
+ * FILE: frontend/src/design-system/components/Badge.tsx
+ * ═══════════════════════════════════════════════════════════════════
+ * PURPOSE: Status pill and tag badge component
+ * WHY: Distinctly marks tiers, operational statuses, and risk levels
+ *      with high contrast, accessible typography and subtle pill borders.
+ * USED BY: Tables, cards, headers
+ * ═══════════════════════════════════════════════════════════════════
+ */
 
-export interface BadgeProps extends React.HTMLAttributes<HTMLSpanElement> {
-  variant?: 'neutral' | 'success' | 'warning' | 'danger' | 'info';
+import React from 'react';
+import { cn } from '@/lib/utils';
+
+interface BadgeProps {
+  children: React.ReactNode;
+  variant?: 'emerald' | 'indigo' | 'blue' | 'amber' | 'rose' | 'zinc';
   size?: 'sm' | 'md';
-  dot?: boolean;
+  className?: string;
 }
 
 export const Badge: React.FC<BadgeProps> = ({
-  className,
-  variant = 'neutral',
-  size = 'md',
-  dot = false,
   children,
-  ...props
+  variant = 'zinc',
+  size = 'md',
+  className = '',
 }) => {
-  const variants = {
-    neutral: 'bg-subtle text-text-secondary border border-border-default',
-    success: 'bg-semantic-success-bg text-semantic-success border border-emerald-200',
-    warning: 'bg-semantic-warning-bg text-semantic-warning border border-amber-200',
-    danger: 'bg-semantic-danger-bg text-semantic-danger border border-rose-200',
-    info: 'bg-semantic-info-bg text-semantic-info border border-cyan-200',
+  const variantStyles = {
+    emerald: 'bg-emerald-50 text-emerald-700 border-emerald-200/80',
+    indigo: 'bg-indigo-50 text-indigo-700 border-indigo-200/80',
+    blue: 'bg-blue-50 text-blue-700 border-blue-200/80',
+    amber: 'bg-amber-50 text-amber-700 border-amber-200/80',
+    rose: 'bg-rose-50 text-rose-700 border-rose-200/80',
+    zinc: 'bg-zinc-100 text-zinc-700 border-zinc-200',
   };
 
-  const dots = {
-    neutral: 'bg-text-tertiary',
-    success: 'bg-semantic-success',
-    warning: 'bg-semantic-warning',
-    danger: 'bg-semantic-danger',
-    info: 'bg-semantic-info',
-  };
-
-  const sizes = {
-    sm: 'text-[11px] h-[20px] px-[6px] gap-[4px] font-medium',
-    md: 'text-[12px] h-[24px] px-[8px] gap-[6px] font-medium',
+  const sizeStyles = {
+    sm: 'text-[11px] px-2 py-0.5 font-medium',
+    md: 'text-xs px-2.5 py-1 font-medium',
   };
 
   return (
     <span
       className={cn(
-        'inline-flex items-center rounded-full leading-none select-none tracking-[0.01em]',
-        variants[variant],
-        sizes[size],
+        "inline-flex items-center gap-1 rounded-full border tracking-tight select-none",
+        variantStyles[variant],
+        sizeStyles[size],
         className
       )}
-      {...props}
     >
-      {dot && <span className={cn('w-[6px] h-[6px] rounded-full shrink-0', dots[variant])} />}
       {children}
     </span>
   );

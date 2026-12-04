@@ -1,0 +1,221 @@
+id,name,country_code,country_name,industry,commodity,tier,quality_score,delivery_score,risk_level,spend_usd,lead_time_days,capacity_units,status,contact_email,created_at
+1,Apex Silicon Technologies,TW,Taiwan,Semiconductors,Semiconductor Silicon,Tier 1,96.4,94.2,Low,5427101.87,21,14052,Active,supply@apexsilicon.tw,2025-07-01 12:00:00+00:00
+2,Nordic Precision Metals,SE,Sweden,Raw Materials,Titanium Alloy Ingot,Tier 1,98.1,91.5,Low,71671952.54,14,27055,Active,orders@nordicprecision.se,2025-10-30 12:00:00+00:00
+3,Shenzhen Micro-Optics Corp,CN,China,Electronics,Optical Quartz Glass,Tier 2,89.5,83.0,Medium,22793763.45,28,21959,Active,b2b@sz-microoptics.com,2025-05-31 12:00:00+00:00
+4,Bavarian Dynamic Motors,DE,Germany,Mechanical,Stainless Steel 316L,Tier 1,97.0,96.8,Low,9462387.96,12,13976,Active,sales@bavarian-motors.de,2025-07-28 12:00:00+00:00
+5,Pacific Polymer Packaging,VN,Vietnam,Packaging,Polyimide Film,Tier 2,84.2,78.5,High,18528330.08,35,16633,Active,contact@pacificpolymer.vn,2026-03-03 12:00:00+00:00
+6,Solaria Rare Earth Elements,AU,Australia,Raw Materials,Rare Earth Neodymium,Tier 2,93.8,89.0,Medium,248119405.11,24,24109,Active,procurement@solariaree.com.au,2025-04-19 12:00:00+00:00
+7,Seoul Precision AG,VN,Vietnam,Raw Materials,Nickel Cathode,Tier 3,81.4,72.8,Medium,37467638.97,39,19084,Active,procurement@seoulprecisionag.vn,2025-03-17 12:00:00+00:00
+8,Montreal Polymer Corp,AU,Australia,Packaging,Carbon Fiber Tow,Tier 2,89.5,80.2,Low,42333623.63,29,29518,Active,procurement@montrealpolymercor.au,2025-11-25 12:00:00+00:00
+9,Vanguard Alloys Technologies,CA,Canada,Semiconductors,Silicon Carbide Wafer,Tier 3,79.7,75.6,Medium,20126943.29,37,31018,Active,procurement@vanguardalloystech.ca,2025-06-01 12:00:00+00:00
+10,Vertex Composites GmbH,SG,Singapore,Packaging,Polyimide Film,Tier 3,79.3,73.0,Medium,17460203.16,37,29026,Active,procurement@vertexcompositesgm.sg,2025-09-21 12:00:00+00:00
+11,Quantum Metallurgy Inc,IN,India,Electronics,Gallium Nitride Substrate,Tier 1,96.7,97.1,Low,15963045.91,17,34459,Active,procurement@quantummetallurgyi.in,2025-11-07 12:00:00+00:00
+12,Aether Foundry Ltd,GB,United Kingdom,Chemicals,Industrial Epoxy Resin,Tier 1,97.7,94.2,Low,6709699.33,18,32312,Active,procurement@aetherfoundryltd.gb,2025-06-10 12:00:00+00:00
+13,Helios Components Industries,FR,France,Electronics,Optical Quartz Glass,Tier 3,79.5,74.0,Medium,20999448.44,32,27905,Active,procurement@helioscomponentsin.fr,2025-09-23 12:00:00+00:00
+14,Titan Micro-Optics Group,MX,Mexico,Mechanical,Stainless Steel 316L,Tier 2,88.7,88.7,Low,9007918.78,28,17162,Active,procurement@titanmicroopticsgr.mx,2025-10-12 12:00:00+00:00
+15,Atlas Rare Earth AG,US,United States,Chemicals,Lithium Carbonate,Tier 1,93.2,86.0,Low,67437837.55,7,37117,Active,procurement@atlasrareearthag.us,2025-12-28 12:00:00+00:00
+16,Zenith Materials Corp,DE,Germany,Semiconductors,Semiconductor Silicon,Tier 2,88.7,88.9,Low,6510286.83,22,16700,Active,procurement@zenithmaterialscor.de,2026-05-23 12:00:00+00:00
+17,Meridian Photonics Technologies,TW,Taiwan,Raw Materials,Copper Cathode,Tier 1,89.0,95.7,Low,23490635.44,11,22406,Active,procurement@meridianphotonicst.tw,2025-05-24 12:00:00+00:00
+18,Polaris Ceramics GmbH,JP,Japan,Raw Materials,High Purity Aluminum,Tier 2,86.2,85.1,Low,7941613.6,13,16863,Active,procurement@polarisceramicsgmb.jp,2025-01-01 12:00:00+00:00
+19,Kinetix Industrial Inc,KR,South Korea,Raw Materials,Rare Earth Neodymium,Tier 2,86.4,92.6,Low,360357128.28,21,30792,Active,procurement@kinetixindustriali.kr,2026-01-08 12:00:00+00:00
+20,Orion Silicon Ltd,CN,China,Raw Materials,Titanium Alloy Ingot,Tier 1,92.6,97.6,Low,65880922.54,5,24141,Active,procurement@orionsiliconltd.cn,2026-03-01 12:00:00+00:00
+21,Nova Dynamic Industries,SE,Sweden,Chemicals,Cobalt Sulfate,Tier 2,85.8,86.8,Low,97918118.5,24,27006,Active,procurement@novadynamicindustr.se,2026-04-20 12:00:00+00:00
+22,Cobalt Robotics Group,VN,Vietnam,Raw Materials,Nickel Cathode,Tier 1,94.9,99.6,Low,48818790.65,19,11131,Active,procurement@cobaltroboticsgrou.vn,2025-07-22 12:00:00+00:00
+23,Summit Semiconductors AG,AU,Australia,Packaging,Carbon Fiber Tow,Tier 1,90.1,90.9,Low,58825957.17,5,10302,Active,procurement@summitsemiconducto.au,2025-01-03 12:00:00+00:00
+24,Apex Electro Corp,CA,Canada,Semiconductors,Silicon Carbide Wafer,Tier 3,85.0,88.5,Low,11427429.66,51,23978,Active,procurement@apexelectrocorp.ca,2025-09-22 12:00:00+00:00
+25,Nordic Systems Technologies,SG,Singapore,Packaging,Polyimide Film,Tier 1,90.6,90.7,Low,15938602.48,10,5347,Active,procurement@nordicsystemstechn.sg,2025-02-06 12:00:00+00:00
+26,Shenzhen Automation GmbH,IN,India,Electronics,Gallium Nitride Substrate,Tier 1,89.7,83.8,Low,19934105.5,11,37856,Active,procurement@shenzhenautomation.in,2025-04-15 12:00:00+00:00
+27,Bavarian Precision Inc,GB,United Kingdom,Chemicals,Industrial Epoxy Resin,Tier 1,91.9,86.5,Low,10514551.23,8,15848,Active,procurement@bavarianprecisioni.gb,2025-03-13 12:00:00+00:00
+28,Pacific Polymer Ltd,FR,France,Electronics,Optical Quartz Glass,Tier 2,91.9,87.6,Low,17266140.5,23,11324,Onboarding,procurement@pacificpolymerltd.fr,2026-03-08 12:00:00+00:00
+29,Solaria Alloys Industries,MX,Mexico,Mechanical,Stainless Steel 316L,Tier 1,88.9,86.0,Medium,10566250.4,15,12819,Onboarding,procurement@solariaalloysindus.mx,2025-02-07 12:00:00+00:00
+30,Kyoto Composites Group,US,United States,Chemicals,Lithium Carbonate,Tier 2,88.9,83.2,Low,48266469.77,30,18299,Active,procurement@kyotocompositesgro.us,2026-01-14 12:00:00+00:00
+31,Seoul Metallurgy AG,DE,Germany,Semiconductors,Semiconductor Silicon,Tier 2,94.9,95.0,Low,7936905.38,22,30197,Active,procurement@seoulmetallurgyag.de,2025-02-17 12:00:00+00:00
+32,Montreal Foundry Corp,TW,Taiwan,Raw Materials,Copper Cathode,Tier 1,90.2,96.5,Low,24794520.22,11,37703,Active,procurement@montrealfoundrycor.tw,2026-05-28 12:00:00+00:00
+33,Vanguard Components Technologies,JP,Japan,Raw Materials,High Purity Aluminum,Tier 1,94.4,96.5,Low,4150341.51,5,31816,Active,procurement@vanguardcomponents.jp,2025-07-26 12:00:00+00:00
+34,Vertex Micro-Optics GmbH,KR,South Korea,Raw Materials,Rare Earth Neodymium,Tier 1,92.6,98.0,Low,344210967.44,6,24854,Active,procurement@vertexmicroopticsg.kr,2025-01-20 12:00:00+00:00
+35,Quantum Rare Earth Inc,CN,China,Raw Materials,Titanium Alloy Ingot,Tier 1,92.6,98.5,Low,98062289.81,17,38609,Active,procurement@quantumrareearthin.cn,2025-01-21 12:00:00+00:00
+36,Aether Materials Ltd,SE,Sweden,Chemicals,Cobalt Sulfate,Tier 1,95.0,94.0,Low,92564253.88,7,5227,Active,procurement@aethermaterialsltd.se,2024-12-30 12:00:00+00:00
+37,Helios Photonics Industries,VN,Vietnam,Raw Materials,Nickel Cathode,Tier 3,80.3,69.5,Medium,62547351.49,30,15077,Active,procurement@heliosphotonicsind.vn,2025-03-14 12:00:00+00:00
+38,Titan Ceramics Group,AU,Australia,Packaging,Carbon Fiber Tow,Tier 2,87.3,79.7,Low,46884913.28,20,38691,Active,procurement@titanceramicsgroup.au,2025-02-21 12:00:00+00:00
+39,Atlas Industrial AG,CA,Canada,Semiconductors,Silicon Carbide Wafer,Tier 2,82.6,79.5,Medium,11482657.69,35,21639,Active,procurement@atlasindustrialag.ca,2025-07-19 12:00:00+00:00
+40,Zenith Silicon Corp,SG,Singapore,Packaging,Polyimide Film,Tier 1,99.8,87.6,Low,12108684.41,12,10455,Active,procurement@zenithsiliconcorp.sg,2026-01-02 12:00:00+00:00
+41,Meridian Dynamic Technologies,IN,India,Electronics,Gallium Nitride Substrate,Tier 1,88.2,91.7,Low,25607573.64,12,20024,Active,procurement@meridiandynamictec.in,2025-07-20 12:00:00+00:00
+42,Polaris Robotics GmbH,GB,United Kingdom,Chemicals,Industrial Epoxy Resin,Tier 2,89.5,85.8,Low,5998329.32,24,22257,Active,procurement@polarisroboticsgmb.gb,2026-02-26 12:00:00+00:00
+43,Kinetix Semiconductors Inc,FR,France,Electronics,Optical Quartz Glass,Tier 1,99.8,99.6,Low,25182431.55,16,37403,Active,procurement@kinetixsemiconduct.fr,2025-08-26 12:00:00+00:00
+44,Orion Electro Ltd,MX,Mexico,Mechanical,Stainless Steel 316L,Tier 1,99.0,94.4,Low,8307429.44,16,33024,Active,procurement@orionelectroltd.mx,2025-02-02 12:00:00+00:00
+45,Nova Systems Industries,US,United States,Chemicals,Lithium Carbonate,Tier 3,82.6,77.8,Low,55209985.71,32,16307,Active,procurement@novasystemsindustr.us,2025-08-31 12:00:00+00:00
+46,Cobalt Automation Group,DE,Germany,Semiconductors,Semiconductor Silicon,Tier 2,87.0,86.5,Low,5985728.31,25,10779,Active,procurement@cobaltautomationgr.de,2025-10-22 12:00:00+00:00
+47,Summit Precision AG,TW,Taiwan,Raw Materials,Copper Cathode,Tier 1,87.6,97.8,Low,15860759.13,12,13240,Active,procurement@summitprecisionag.tw,2025-12-26 12:00:00+00:00
+48,Apex Polymer Corp,JP,Japan,Raw Materials,High Purity Aluminum,Tier 3,88.8,84.0,Low,6821399.8,36,12082,Active,procurement@apexpolymercorp.jp,2025-03-27 12:00:00+00:00
+49,Nordic Alloys Technologies,KR,South Korea,Raw Materials,Rare Earth Neodymium,Tier 2,85.1,90.9,Low,355352753.48,16,37162,Active,procurement@nordicalloystechno.kr,2026-03-25 12:00:00+00:00
+50,Shenzhen Composites GmbH,CN,China,Raw Materials,Titanium Alloy Ingot,Tier 2,95.6,89.5,Low,56480511.11,14,10928,Suspended,procurement@shenzhencomposites.cn,2025-03-29 12:00:00+00:00
+51,Bavarian Metallurgy Inc,SE,Sweden,Chemicals,Cobalt Sulfate,Tier 3,78.6,71.9,Medium,98255833.42,34,23219,Active,procurement@bavarianmetallurgy.se,2025-07-07 12:00:00+00:00
+52,Pacific Foundry Ltd,VN,Vietnam,Raw Materials,Nickel Cathode,Tier 1,98.9,96.3,Low,35286304.67,5,37204,Active,procurement@pacificfoundryltd.vn,2025-03-30 12:00:00+00:00
+53,Solaria Components Industries,AU,Australia,Packaging,Carbon Fiber Tow,Tier 2,85.5,88.7,Low,43056204.75,14,30508,Active,procurement@solariacomponentsi.au,2025-10-21 12:00:00+00:00
+54,Kyoto Micro-Optics Group,CA,Canada,Semiconductors,Silicon Carbide Wafer,Tier 2,92.5,86.8,Low,11672030.21,25,23626,Active,procurement@kyotomicroopticsgr.ca,2025-12-17 12:00:00+00:00
+55,Seoul Rare Earth AG,SG,Singapore,Packaging,Polyimide Film,Tier 1,95.6,98.5,Low,11531778.01,7,11159,Active,procurement@seoulrareearthag.sg,2025-08-10 12:00:00+00:00
+56,Montreal Materials Corp,IN,India,Electronics,Gallium Nitride Substrate,Tier 3,85.0,77.6,Medium,19102256.97,41,19833,Suspended,procurement@montrealmaterialsc.in,2026-04-02 12:00:00+00:00
+57,Vanguard Photonics Technologies,GB,United Kingdom,Chemicals,Industrial Epoxy Resin,Tier 2,79.6,94.3,Low,6275251.68,21,30290,Active,procurement@vanguardphotonicst.gb,2025-03-16 12:00:00+00:00
+58,Vertex Ceramics GmbH,FR,France,Electronics,Optical Quartz Glass,Tier 1,87.3,88.6,Low,18870037.31,16,24071,Active,procurement@vertexceramicsgmbh.fr,2026-04-06 12:00:00+00:00
+59,Quantum Industrial Inc,MX,Mexico,Mechanical,Stainless Steel 316L,Tier 3,79.5,80.0,Medium,8887644.79,38,28825,Active,procurement@quantumindustriali.mx,2025-02-05 12:00:00+00:00
+60,Aether Silicon Ltd,US,United States,Chemicals,Lithium Carbonate,Tier 1,91.0,92.0,Low,75251830.36,15,15111,Onboarding,procurement@aethersiliconltd.us,2025-06-15 12:00:00+00:00
+61,Helios Dynamic Industries,DE,Germany,Semiconductors,Semiconductor Silicon,Tier 1,93.5,97.6,Low,6220536.19,5,15072,Active,procurement@heliosdynamicindus.de,2025-03-03 12:00:00+00:00
+62,Titan Robotics Group,TW,Taiwan,Raw Materials,Copper Cathode,Tier 1,97.1,91.4,Low,17828297.02,15,20629,Active,procurement@titanroboticsgroup.tw,2026-05-14 12:00:00+00:00
+63,Atlas Semiconductors AG,JP,Japan,Raw Materials,High Purity Aluminum,Tier 1,99.7,93.5,Low,5177327.96,8,6855,Active,procurement@atlassemiconductor.jp,2026-02-20 12:00:00+00:00
+64,Zenith Electro Corp,KR,South Korea,Raw Materials,Rare Earth Neodymium,Tier 1,97.4,99.6,Low,343727697.1,5,5153,Active,procurement@zenithelectrocorp.kr,2026-05-13 12:00:00+00:00
+65,Meridian Systems Technologies,CN,China,Raw Materials,Titanium Alloy Ingot,Tier 2,91.9,82.2,Low,72523997.53,20,24005,Active,procurement@meridiansystemstec.cn,2025-04-07 12:00:00+00:00
+66,Polaris Automation GmbH,SE,Sweden,Chemicals,Cobalt Sulfate,Tier 2,89.5,92.8,Low,89602114.19,21,14012,Active,procurement@polarisautomationg.se,2025-06-19 12:00:00+00:00
+67,Kinetix Precision Inc,VN,Vietnam,Raw Materials,Nickel Cathode,Tier 2,87.4,87.4,Medium,46302032.33,35,38174,Active,procurement@kinetixprecisionin.vn,2026-01-05 12:00:00+00:00
+68,Orion Polymer Ltd,AU,Australia,Packaging,Carbon Fiber Tow,Tier 1,90.4,94.8,Low,37948010.29,13,34404,Active,procurement@orionpolymerltd.au,2026-02-07 12:00:00+00:00
+69,Nova Alloys Industries,CA,Canada,Semiconductors,Silicon Carbide Wafer,Tier 2,86.1,83.9,Low,11183163.08,35,17280,Active,procurement@novaalloysindustri.ca,2025-08-03 12:00:00+00:00
+70,Cobalt Composites Group,SG,Singapore,Packaging,Polyimide Film,Tier 2,88.8,88.9,Low,17970661.07,21,23538,Active,procurement@cobaltcompositesgr.sg,2025-07-01 12:00:00+00:00
+71,Summit Metallurgy AG,IN,India,Electronics,Gallium Nitride Substrate,Tier 1,94.9,99.6,Low,17957411.0,14,30668,Active,procurement@summitmetallurgyag.in,2025-08-28 12:00:00+00:00
+72,Apex Foundry Corp,GB,United Kingdom,Chemicals,Industrial Epoxy Resin,Tier 2,84.4,89.2,Low,6257714.14,30,24785,Active,procurement@apexfoundrycorp.gb,2025-12-06 12:00:00+00:00
+73,Nordic Components Technologies,FR,France,Electronics,Optical Quartz Glass,Tier 1,97.9,82.9,Low,21520215.54,11,19532,Active,procurement@nordiccomponentste.fr,2025-11-15 12:00:00+00:00
+74,Shenzhen Micro-Optics GmbH,MX,Mexico,Mechanical,Stainless Steel 316L,Tier 1,91.0,84.7,Low,8784101.23,5,20735,Suspended,procurement@shenzhenmicrooptic.mx,2025-04-14 12:00:00+00:00
+75,Bavarian Rare Earth Inc,US,United States,Chemicals,Lithium Carbonate,Tier 1,96.0,84.4,Low,58417072.77,12,28623,Active,procurement@bavarianrareearthi.us,2026-02-12 12:00:00+00:00
+76,Pacific Materials Ltd,DE,Germany,Semiconductors,Semiconductor Silicon,Tier 2,85.1,90.4,Low,4745910.57,33,33057,Active,procurement@pacificmaterialslt.de,2024-12-17 12:00:00+00:00
+77,Solaria Photonics Industries,TW,Taiwan,Raw Materials,Copper Cathode,Tier 1,99.8,90.6,Low,22003867.62,22,21790,Active,procurement@solariaphotonicsin.tw,2025-09-24 12:00:00+00:00
+78,Kyoto Ceramics Group,JP,Japan,Raw Materials,High Purity Aluminum,Tier 1,90.0,90.5,Low,8809266.49,16,11803,Active,procurement@kyotoceramicsgroup.jp,2025-09-13 12:00:00+00:00
+79,Seoul Industrial AG,KR,South Korea,Raw Materials,Rare Earth Neodymium,Tier 2,84.7,76.2,Medium,283323521.23,19,19238,Active,procurement@seoulindustrialag.kr,2025-06-08 12:00:00+00:00
+80,Montreal Silicon Corp,CN,China,Raw Materials,Titanium Alloy Ingot,Tier 2,83.8,89.4,Low,75054583.41,27,23597,Active,procurement@montrealsiliconcor.cn,2025-04-15 12:00:00+00:00
+81,Vanguard Dynamic Technologies,SE,Sweden,Chemicals,Cobalt Sulfate,Tier 2,86.7,81.4,Low,74422300.86,17,34679,Active,procurement@vanguarddynamictec.se,2025-08-22 12:00:00+00:00
+82,Vertex Robotics GmbH,VN,Vietnam,Raw Materials,Nickel Cathode,Tier 1,93.7,94.8,Low,38827818.06,14,16076,Active,procurement@vertexroboticsgmbh.vn,2026-02-21 12:00:00+00:00
+83,Quantum Semiconductors Inc,AU,Australia,Packaging,Carbon Fiber Tow,Tier 1,91.3,96.0,Low,42384360.4,15,19543,Active,procurement@quantumsemiconduct.au,2026-01-05 12:00:00+00:00
+84,Aether Electro Ltd,CA,Canada,Semiconductors,Silicon Carbide Wafer,Tier 2,81.9,92.8,Low,12343736.88,31,23027,Onboarding,procurement@aetherelectroltd.ca,2025-05-11 12:00:00+00:00
+85,Helios Systems Industries,SG,Singapore,Packaging,Polyimide Film,Tier 3,77.0,81.4,Low,7722967.14,45,38653,Active,procurement@heliossystemsindus.sg,2025-06-16 12:00:00+00:00
+86,Titan Automation Group,IN,India,Electronics,Gallium Nitride Substrate,Tier 3,82.5,87.5,Low,11215469.55,24,38713,Active,procurement@titanautomationgro.in,2025-09-13 12:00:00+00:00
+87,Atlas Precision AG,GB,United Kingdom,Chemicals,Industrial Epoxy Resin,Tier 2,80.5,88.3,Low,11396362.73,20,23914,Active,procurement@atlasprecisionag.gb,2025-03-28 12:00:00+00:00
+88,Zenith Polymer Corp,FR,France,Electronics,Optical Quartz Glass,Tier 3,83.4,68.2,Medium,24376197.71,37,31694,Active,procurement@zenithpolymercorp.fr,2025-05-15 12:00:00+00:00
+89,Meridian Alloys Technologies,MX,Mexico,Mechanical,Stainless Steel 316L,Tier 3,76.1,81.4,Medium,11674380.16,35,13177,Active,procurement@meridianalloystech.mx,2025-02-26 12:00:00+00:00
+90,Polaris Composites GmbH,US,United States,Chemicals,Lithium Carbonate,Tier 1,95.1,89.6,Low,68789371.88,16,26371,Onboarding,procurement@polariscompositesg.us,2025-06-07 12:00:00+00:00
+91,Kinetix Metallurgy Inc,DE,Germany,Semiconductors,Semiconductor Silicon,Tier 1,83.9,99.6,Low,8077911.57,29,20714,Active,procurement@kinetixmetallurgyi.de,2025-11-02 12:00:00+00:00
+92,Orion Foundry Ltd,TW,Taiwan,Raw Materials,Copper Cathode,Tier 1,93.2,86.9,Low,15892752.1,17,19871,Active,procurement@orionfoundryltd.tw,2025-03-25 12:00:00+00:00
+93,Nova Components Industries,JP,Japan,Raw Materials,High Purity Aluminum,Tier 2,86.6,84.7,Low,6583853.49,27,22353,Active,procurement@novacomponentsindu.jp,2025-01-26 12:00:00+00:00
+94,Cobalt Micro-Optics Group,KR,South Korea,Raw Materials,Rare Earth Neodymium,Tier 2,95.0,79.4,Low,235406141.1,27,38710,Active,procurement@cobaltmicroopticsg.kr,2025-06-27 12:00:00+00:00
+95,Summit Rare Earth AG,CN,China,Raw Materials,Titanium Alloy Ingot,Tier 1,92.6,83.7,Low,96634527.96,13,17134,Active,procurement@summitrareearthag.cn,2025-02-05 12:00:00+00:00
+96,Apex Materials Corp,SE,Sweden,Chemicals,Cobalt Sulfate,Tier 1,87.2,95.7,Low,82327301.45,10,26696,Active,procurement@apexmaterialscorp.se,2025-06-17 12:00:00+00:00
+97,Nordic Photonics Technologies,VN,Vietnam,Raw Materials,Nickel Cathode,Tier 1,88.5,97.6,Low,50883414.14,16,13771,Active,procurement@nordicphotonicstec.vn,2025-04-03 12:00:00+00:00
+98,Shenzhen Ceramics GmbH,AU,Australia,Packaging,Carbon Fiber Tow,Tier 2,90.6,92.4,Low,46980667.65,20,10991,Active,procurement@shenzhenceramicsgm.au,2025-08-05 12:00:00+00:00
+99,Bavarian Industrial Inc,CA,Canada,Semiconductors,Silicon Carbide Wafer,Tier 1,92.1,90.7,Low,12025249.1,15,37830,Active,procurement@bavarianindustrial.ca,2025-01-02 12:00:00+00:00
+100,Pacific Silicon Ltd,SG,Singapore,Packaging,Polyimide Film,Tier 1,90.7,80.2,Low,17442077.79,8,32655,Active,procurement@pacificsiliconltd.sg,2025-12-18 12:00:00+00:00
+101,Solaria Dynamic Industries,IN,India,Electronics,Gallium Nitride Substrate,Tier 1,89.7,92.7,Low,22215120.79,20,39199,Active,procurement@solariadynamicindu.in,2025-12-23 12:00:00+00:00
+102,Kyoto Robotics Group,GB,United Kingdom,Chemicals,Industrial Epoxy Resin,Tier 1,96.7,92.9,Low,6326463.42,18,8888,Active,procurement@kyotoroboticsgroup.gb,2025-09-03 12:00:00+00:00
+103,Seoul Semiconductors AG,FR,France,Electronics,Optical Quartz Glass,Tier 2,90.9,83.6,Low,20668470.78,17,25911,Active,procurement@seoulsemiconductor.fr,2026-01-25 12:00:00+00:00
+104,Montreal Electro Corp,MX,Mexico,Mechanical,Stainless Steel 316L,Tier 2,94.1,87.1,Low,9606586.46,28,35238,Active,procurement@montrealelectrocor.mx,2025-05-16 12:00:00+00:00
+105,Vanguard Systems Technologies,US,United States,Chemicals,Lithium Carbonate,Tier 1,96.3,92.0,Low,52823869.13,15,33579,Active,procurement@vanguardsystemstec.us,2026-05-19 12:00:00+00:00
+106,Vertex Automation GmbH,DE,Germany,Semiconductors,Semiconductor Silicon,Tier 1,84.6,98.5,Low,4959222.7,21,22289,Active,procurement@vertexautomationgm.de,2026-06-02 12:00:00+00:00
+107,Quantum Precision Inc,TW,Taiwan,Raw Materials,Copper Cathode,Tier 2,90.2,83.5,Low,43217862.8,18,24492,Onboarding,procurement@quantumprecisionin.tw,2025-10-02 12:00:00+00:00
+108,Aether Polymer Ltd,JP,Japan,Raw Materials,High Purity Aluminum,Tier 3,86.3,72.4,Medium,7371462.77,39,15375,Active,procurement@aetherpolymerltd.jp,2026-02-08 12:00:00+00:00
+109,Helios Alloys Industries,KR,South Korea,Raw Materials,Rare Earth Neodymium,Tier 1,97.1,96.5,Low,426887242.59,16,29573,Active,procurement@heliosalloysindust.kr,2026-03-07 12:00:00+00:00
+110,Titan Composites Group,CN,China,Raw Materials,Titanium Alloy Ingot,Tier 2,95.3,93.0,Low,31100715.89,25,32174,Active,procurement@titancompositesgro.cn,2026-03-19 12:00:00+00:00
+111,Atlas Metallurgy AG,SE,Sweden,Chemicals,Cobalt Sulfate,Tier 2,88.3,78.3,Low,75263025.03,23,25223,Suspended,procurement@atlasmetallurgyag.se,2025-07-24 12:00:00+00:00
+112,Zenith Foundry Corp,VN,Vietnam,Raw Materials,Nickel Cathode,Tier 1,95.0,93.2,Low,37563396.04,12,30256,Active,procurement@zenithfoundrycorp.vn,2026-05-08 12:00:00+00:00
+113,Meridian Components Technologies,AU,Australia,Packaging,Carbon Fiber Tow,Tier 2,89.6,75.7,Medium,42962611.08,23,34658,Active,procurement@meridiancomponents.au,2025-02-18 12:00:00+00:00
+114,Polaris Micro-Optics GmbH,CA,Canada,Semiconductors,Silicon Carbide Wafer,Tier 1,90.5,87.0,Low,7581188.69,16,31708,Active,procurement@polarismicrooptics.ca,2025-08-02 12:00:00+00:00
+115,Kinetix Rare Earth Inc,SG,Singapore,Packaging,Polyimide Film,Tier 3,80.2,78.7,Low,21706727.22,32,19980,Active,procurement@kinetixrareearthin.sg,2025-10-27 12:00:00+00:00
+116,Orion Materials Ltd,IN,India,Electronics,Gallium Nitride Substrate,Tier 1,95.3,90.8,Low,17679235.94,15,14288,Suspended,procurement@orionmaterialsltd.in,2026-02-28 12:00:00+00:00
+117,Nova Photonics Industries,GB,United Kingdom,Chemicals,Industrial Epoxy Resin,Tier 1,89.1,81.4,Low,9012110.29,5,19455,Active,procurement@novaphotonicsindus.gb,2025-08-29 12:00:00+00:00
+118,Cobalt Ceramics Group,FR,France,Electronics,Optical Quartz Glass,Tier 2,89.7,94.1,Low,24851806.69,17,35141,Active,procurement@cobaltceramicsgrou.fr,2025-03-31 12:00:00+00:00
+119,Summit Industrial AG,MX,Mexico,Mechanical,Stainless Steel 316L,Tier 1,99.8,99.6,Low,5811366.0,11,33174,Active,procurement@summitindustrialag.mx,2025-05-12 12:00:00+00:00
+120,Apex Silicon Corp,US,United States,Chemicals,Lithium Carbonate,Tier 2,89.5,99.6,Low,40793531.08,29,25152,Active,procurement@apexsiliconcorp.us,2025-01-15 12:00:00+00:00
+121,Nordic Dynamic Technologies,DE,Germany,Semiconductors,Semiconductor Silicon,Tier 2,88.1,87.0,Low,8053776.03,24,6636,Active,procurement@nordicdynamictechn.de,2025-12-03 12:00:00+00:00
+122,Shenzhen Robotics GmbH,TW,Taiwan,Raw Materials,Copper Cathode,Tier 2,81.9,85.2,Low,22755577.81,24,39147,Active,procurement@shenzhenroboticsgm.tw,2026-02-24 12:00:00+00:00
+123,Bavarian Semiconductors Inc,JP,Japan,Raw Materials,High Purity Aluminum,Tier 2,87.8,87.0,Low,6033199.69,17,28572,Active,procurement@bavariansemiconduc.jp,2025-09-10 12:00:00+00:00
+124,Pacific Electro Ltd,KR,South Korea,Raw Materials,Rare Earth Neodymium,Tier 1,93.9,91.8,Low,363150778.34,13,8682,Onboarding,procurement@pacificelectroltd.kr,2024-12-20 12:00:00+00:00
+125,Solaria Systems Industries,CN,China,Raw Materials,Titanium Alloy Ingot,Tier 3,76.9,79.1,Medium,81798163.13,41,33577,Active,procurement@solariasystemsindu.cn,2025-03-05 12:00:00+00:00
+126,Kyoto Automation Group,SE,Sweden,Chemicals,Cobalt Sulfate,Tier 2,86.3,85.7,Low,91486818.81,22,23340,Active,procurement@kyotoautomationgro.se,2025-05-04 12:00:00+00:00
+127,Montreal Micro-Optics Technologies VN-127,VN,Vietnam,Raw Materials,Nickel Cathode,Tier 1,87.6,95.1,Low,34932966.07,14,26117,Active,procurement@montrealmicrooptic.vn,2025-01-12 12:00:00+00:00
+128,Vanguard Rare Earth GmbH AU-128,AU,Australia,Packaging,Carbon Fiber Tow,Tier 1,93.1,86.0,Low,45225251.43,14,27774,Active,procurement@vanguardrareearthg.au,2025-10-24 12:00:00+00:00
+129,Vertex Materials Inc CA-129,CA,Canada,Semiconductors,Silicon Carbide Wafer,Tier 2,92.1,91.9,Low,15349969.78,32,16658,Active,procurement@vertexmaterialsinc.ca,2026-01-23 12:00:00+00:00
+130,Quantum Photonics Ltd SG-130,SG,Singapore,Packaging,Polyimide Film,Tier 1,90.4,93.7,Low,22605672.25,10,20804,Active,procurement@quantumphotonicslt.sg,2025-08-22 12:00:00+00:00
+131,Aether Ceramics Industries IN-131,IN,India,Electronics,Gallium Nitride Substrate,Tier 2,88.3,85.5,Low,14370788.27,26,10134,Suspended,procurement@aetherceramicsindu.in,2026-03-08 12:00:00+00:00
+132,Helios Industrial Group GB-132,GB,United Kingdom,Chemicals,Industrial Epoxy Resin,Tier 2,87.6,90.7,Low,8363028.26,29,37039,Active,procurement@heliosindustrialgr.gb,2025-07-11 12:00:00+00:00
+133,Titan Silicon AG FR-133,FR,France,Electronics,Optical Quartz Glass,Tier 2,86.5,87.3,Low,31607016.52,6,17980,Active,procurement@titansiliconagfr13.fr,2025-09-24 12:00:00+00:00
+134,Atlas Dynamic Corp MX-134,MX,Mexico,Mechanical,Stainless Steel 316L,Tier 1,96.0,86.6,Low,7245619.01,9,28014,Active,procurement@atlasdynamiccorpmx.mx,2025-07-03 12:00:00+00:00
+135,Zenith Robotics Technologies US-135,US,United States,Chemicals,Lithium Carbonate,Tier 3,88.3,78.2,Low,48200169.39,27,24342,Active,procurement@zenithroboticstech.us,2024-12-15 12:00:00+00:00
+136,Meridian Semiconductors GmbH DE-136,DE,Germany,Semiconductors,Semiconductor Silicon,Tier 1,90.9,98.1,Low,7709312.24,14,22385,Active,procurement@meridiansemiconduc.de,2025-11-04 12:00:00+00:00
+137,Polaris Electro Inc TW-137,TW,Taiwan,Raw Materials,Copper Cathode,Tier 2,83.6,91.6,Low,37833085.97,21,26487,Active,procurement@polariselectroinct.tw,2025-01-07 12:00:00+00:00
+138,Kinetix Systems Ltd JP-138,JP,Japan,Raw Materials,High Purity Aluminum,Tier 1,95.0,97.0,Low,4969065.71,16,15138,Active,procurement@kinetixsystemsltdj.jp,2025-02-08 12:00:00+00:00
+139,Orion Automation Industries KR-139,KR,South Korea,Raw Materials,Rare Earth Neodymium,Tier 3,80.2,74.8,Medium,289210711.05,39,30715,Active,procurement@orionautomationind.kr,2025-05-02 12:00:00+00:00
+140,Nova Precision Group CN-140,CN,China,Raw Materials,Titanium Alloy Ingot,Tier 1,95.5,97.2,Low,95551745.86,14,11632,Active,procurement@novaprecisiongroup.cn,2025-06-20 12:00:00+00:00
+141,Cobalt Polymer AG SE-141,SE,Sweden,Chemicals,Cobalt Sulfate,Tier 1,92.3,96.5,Low,110123621.22,14,9595,Active,procurement@cobaltpolymeragse1.se,2025-06-16 12:00:00+00:00
+142,Summit Alloys Corp VN-142,VN,Vietnam,Raw Materials,Nickel Cathode,Tier 2,82.8,93.4,Low,57704749.0,20,36962,Active,procurement@summitalloyscorpvn.vn,2025-06-09 12:00:00+00:00
+143,Apex Composites Technologies AU-143,AU,Australia,Packaging,Carbon Fiber Tow,Tier 1,92.8,91.1,Low,36349680.13,17,30954,Onboarding,procurement@apexcompositestech.au,2026-02-15 12:00:00+00:00
+144,Nordic Metallurgy GmbH CA-144,CA,Canada,Semiconductors,Silicon Carbide Wafer,Tier 2,86.5,73.5,Medium,11571658.12,24,30129,Active,procurement@nordicmetallurgygm.ca,2024-12-24 12:00:00+00:00
+145,Shenzhen Foundry Inc SG-145,SG,Singapore,Packaging,Polyimide Film,Tier 1,91.9,95.7,Low,10123547.63,10,17689,Active,procurement@shenzhenfoundryinc.sg,2025-10-08 12:00:00+00:00
+146,Bavarian Components Ltd IN-146,IN,India,Electronics,Gallium Nitride Substrate,Tier 3,77.5,82.9,Medium,29091697.12,38,33320,Active,procurement@bavariancomponents.in,2026-01-24 12:00:00+00:00
+147,Pacific Micro-Optics Industries GB-147,GB,United Kingdom,Chemicals,Industrial Epoxy Resin,Tier 3,77.5,79.9,Low,9354113.75,26,8683,Active,procurement@pacificmicrooptics.gb,2025-09-18 12:00:00+00:00
+148,Solaria Rare Earth Group FR-148,FR,France,Electronics,Optical Quartz Glass,Tier 2,88.6,87.8,Low,32252411.48,24,15024,Active,procurement@solariarareearthgr.fr,2026-02-06 12:00:00+00:00
+149,Kyoto Materials AG MX-149,MX,Mexico,Mechanical,Stainless Steel 316L,Tier 3,78.8,77.2,Medium,7361416.68,27,13208,Active,procurement@kyotomaterialsagmx.mx,2026-03-22 12:00:00+00:00
+150,Seoul Photonics Corp US-150,US,United States,Chemicals,Lithium Carbonate,Tier 2,87.0,76.7,Low,46047240.8,18,19037,Active,procurement@seoulphotonicscorp.us,2025-07-05 12:00:00+00:00
+151,Montreal Ceramics Technologies DE-151,DE,Germany,Semiconductors,Semiconductor Silicon,Tier 3,82.5,76.7,Medium,5426555.73,36,12826,Onboarding,procurement@montrealceramicste.de,2025-06-11 12:00:00+00:00
+152,Vanguard Industrial GmbH TW-152,TW,Taiwan,Raw Materials,Copper Cathode,Tier 1,87.5,96.6,Low,19595441.77,12,15327,Active,procurement@vanguardindustrial.tw,2025-05-30 12:00:00+00:00
+153,Vertex Silicon Inc JP-153,JP,Japan,Raw Materials,High Purity Aluminum,Tier 3,86.7,86.2,Low,4052475.18,36,15394,Active,procurement@vertexsiliconincjp.jp,2025-09-28 12:00:00+00:00
+154,Quantum Dynamic Ltd KR-154,KR,South Korea,Raw Materials,Rare Earth Neodymium,Tier 2,90.2,79.5,Low,361867300.79,28,37776,Active,procurement@quantumdynamicltdk.kr,2025-10-23 12:00:00+00:00
+155,Aether Robotics Industries CN-155,CN,China,Raw Materials,Titanium Alloy Ingot,Tier 1,99.8,91.5,Low,121315947.86,7,24945,Active,procurement@aetherroboticsindu.cn,2025-02-15 12:00:00+00:00
+156,Helios Semiconductors Group SE-156,SE,Sweden,Chemicals,Cobalt Sulfate,Tier 1,92.5,94.9,Low,87159211.38,8,8038,Active,procurement@heliossemiconducto.se,2025-10-12 12:00:00+00:00
+157,Titan Electro AG VN-157,VN,Vietnam,Raw Materials,Nickel Cathode,Tier 2,86.9,95.2,Low,43247024.55,23,14394,Active,procurement@titanelectroagvn15.vn,2025-03-17 12:00:00+00:00
+158,Atlas Systems Corp AU-158,AU,Australia,Packaging,Carbon Fiber Tow,Tier 3,87.3,76.6,Low,23979228.1,41,12051,Active,procurement@atlassystemscorpau.au,2025-09-05 12:00:00+00:00
+159,Zenith Automation Technologies CA-159,CA,Canada,Semiconductors,Silicon Carbide Wafer,Tier 2,78.3,74.5,Medium,14710100.03,20,31590,Active,procurement@zenithautomationte.ca,2026-04-19 12:00:00+00:00
+160,Meridian Precision GmbH SG-160,SG,Singapore,Packaging,Polyimide Film,Tier 1,98.3,98.7,Low,9069042.13,15,39570,Active,procurement@meridianprecisiong.sg,2025-06-17 12:00:00+00:00
+161,Polaris Polymer Inc IN-161,IN,India,Electronics,Gallium Nitride Substrate,Tier 2,88.0,93.6,Low,21854473.88,9,21560,Active,procurement@polarispolymerinci.in,2025-06-15 12:00:00+00:00
+162,Kinetix Alloys Ltd GB-162,GB,United Kingdom,Chemicals,Industrial Epoxy Resin,Tier 1,87.7,87.6,Medium,5390049.39,8,21244,Active,procurement@kinetixalloysltdgb.gb,2026-05-21 12:00:00+00:00
+163,Orion Composites Industries FR-163,FR,France,Electronics,Optical Quartz Glass,Tier 1,89.2,82.5,Low,27870207.24,13,8633,Active,procurement@orioncompositesind.fr,2025-03-15 12:00:00+00:00
+164,Nova Metallurgy Group MX-164,MX,Mexico,Mechanical,Stainless Steel 316L,Tier 2,89.5,87.8,Low,6968064.85,16,34550,Active,procurement@novametallurgygrou.mx,2026-04-30 12:00:00+00:00
+165,Cobalt Foundry AG US-165,US,United States,Chemicals,Lithium Carbonate,Tier 1,88.2,91.3,Low,83267193.19,16,8326,Onboarding,procurement@cobaltfoundryagus1.us,2025-09-24 12:00:00+00:00
+166,Summit Components Corp DE-166,DE,Germany,Semiconductors,Semiconductor Silicon,Tier 3,84.7,88.1,Low,6401582.96,45,5944,Active,procurement@summitcomponentsco.de,2026-02-09 12:00:00+00:00
+167,Apex Micro-Optics Technologies TW-167,TW,Taiwan,Raw Materials,Copper Cathode,Tier 1,88.4,90.3,Low,16686077.16,16,11310,Active,procurement@apexmicroopticstec.tw,2025-12-13 12:00:00+00:00
+168,Nordic Rare Earth GmbH JP-168,JP,Japan,Raw Materials,High Purity Aluminum,Tier 1,90.3,99.6,Low,4809673.55,15,33039,Active,procurement@nordicrareearthgmb.jp,2025-02-10 12:00:00+00:00
+169,Shenzhen Materials Inc KR-169,KR,South Korea,Raw Materials,Rare Earth Neodymium,Tier 2,82.2,75.5,Low,270443048.91,10,38691,Active,procurement@shenzhenmaterialsi.kr,2025-04-23 12:00:00+00:00
+170,Bavarian Photonics Ltd CN-170,CN,China,Raw Materials,Titanium Alloy Ingot,Tier 2,91.3,80.5,Medium,59262035.49,27,8023,Suspended,procurement@bavarianphotonicsl.cn,2025-07-28 12:00:00+00:00
+171,Pacific Ceramics Industries SE-171,SE,Sweden,Chemicals,Cobalt Sulfate,Tier 2,83.3,79.0,Low,96175650.31,24,21455,Active,procurement@pacificceramicsind.se,2026-03-27 12:00:00+00:00
+172,Solaria Industrial Group VN-172,VN,Vietnam,Raw Materials,Nickel Cathode,Tier 1,96.6,99.6,Low,42296008.38,21,28335,Active,procurement@solariaindustrialg.vn,2025-10-27 12:00:00+00:00
+173,Kyoto Silicon AG AU-173,AU,Australia,Packaging,Carbon Fiber Tow,Tier 2,86.3,75.6,Low,49529228.94,22,38925,Active,procurement@kyotosiliconagau17.au,2025-08-02 12:00:00+00:00
+174,Seoul Dynamic Corp CA-174,CA,Canada,Semiconductors,Silicon Carbide Wafer,Tier 2,85.0,82.0,Low,8588133.5,28,15698,Active,procurement@seouldynamiccorpca.ca,2026-03-07 12:00:00+00:00
+175,Montreal Robotics Technologies SG-175,SG,Singapore,Packaging,Polyimide Film,Tier 2,91.3,83.0,Low,23568908.4,23,38973,Active,procurement@montrealroboticste.sg,2025-01-20 12:00:00+00:00
+176,Vanguard Semiconductors GmbH IN-176,IN,India,Electronics,Gallium Nitride Substrate,Tier 2,94.5,93.5,Low,26403598.41,21,39261,Active,procurement@vanguardsemiconduc.in,2026-06-02 12:00:00+00:00
+177,Vertex Electro Inc GB-177,GB,United Kingdom,Chemicals,Industrial Epoxy Resin,Tier 1,99.8,95.0,Low,7166346.68,12,13381,Active,procurement@vertexelectroincgb.gb,2025-09-09 12:00:00+00:00
+178,Quantum Systems Ltd FR-178,FR,France,Electronics,Optical Quartz Glass,Tier 2,89.1,78.2,Medium,31284213.83,23,7039,Active,procurement@quantumsystemsltdf.fr,2026-01-10 12:00:00+00:00
+179,Aether Automation Industries MX-179,MX,Mexico,Mechanical,Stainless Steel 316L,Tier 1,92.3,81.3,Low,6822966.37,15,32715,Suspended,procurement@aetherautomationin.mx,2025-02-27 12:00:00+00:00
+180,Helios Precision Group US-180,US,United States,Chemicals,Lithium Carbonate,Tier 1,89.9,93.3,Low,57970709.2,5,13555,Active,procurement@heliosprecisiongro.us,2025-08-04 12:00:00+00:00
+181,Titan Polymer AG DE-181,DE,Germany,Semiconductors,Semiconductor Silicon,Tier 2,93.2,70.2,Low,6056358.2,21,12742,Active,procurement@titanpolymeragde18.de,2025-03-09 12:00:00+00:00
+182,Atlas Alloys Corp TW-182,TW,Taiwan,Raw Materials,Copper Cathode,Tier 1,96.4,99.6,Low,25566319.01,12,20176,Active,procurement@atlasalloyscorptw1.tw,2025-05-28 12:00:00+00:00
+183,Zenith Composites Technologies JP-183,JP,Japan,Raw Materials,High Purity Aluminum,Tier 1,91.6,92.9,Low,6918287.17,5,38636,Active,procurement@zenithcompositeste.jp,2025-08-26 12:00:00+00:00
+184,Meridian Metallurgy GmbH KR-184,KR,South Korea,Raw Materials,Rare Earth Neodymium,Tier 1,93.5,97.1,Low,194313787.67,5,11956,Suspended,procurement@meridianmetallurgy.kr,2025-10-29 12:00:00+00:00
+185,Polaris Foundry Inc CN-185,CN,China,Raw Materials,Titanium Alloy Ingot,Tier 3,83.5,81.1,Medium,60680044.51,50,9681,Active,procurement@polarisfoundryincc.cn,2025-10-15 12:00:00+00:00
+186,Kinetix Components Ltd SE-186,SE,Sweden,Chemicals,Cobalt Sulfate,Tier 1,91.8,87.3,Low,112424635.93,27,24079,Active,procurement@kinetixcomponentsl.se,2025-12-24 12:00:00+00:00
+187,Orion Micro-Optics Industries VN-187,VN,Vietnam,Raw Materials,Nickel Cathode,Tier 2,90.4,78.4,Medium,65480834.8,26,30275,Active,procurement@orionmicroopticsin.vn,2025-08-20 12:00:00+00:00
+188,Nova Rare Earth Group AU-188,AU,Australia,Packaging,Carbon Fiber Tow,Tier 2,86.9,83.4,Low,44277160.73,29,32694,Active,procurement@novarareearthgroup.au,2026-02-22 12:00:00+00:00
+189,Cobalt Materials AG CA-189,CA,Canada,Semiconductors,Silicon Carbide Wafer,Tier 1,89.3,99.6,Low,13278733.54,21,9443,Active,procurement@cobaltmaterialsagc.ca,2024-12-25 12:00:00+00:00
+190,Summit Photonics Corp SG-190,SG,Singapore,Packaging,Polyimide Film,Tier 3,81.4,79.5,Low,15253141.17,37,12543,Onboarding,procurement@summitphotonicscor.sg,2024-12-27 12:00:00+00:00
+191,Apex Ceramics Technologies IN-191,IN,India,Electronics,Gallium Nitride Substrate,Tier 2,86.7,84.6,Low,19034881.29,13,30334,Active,procurement@apexceramicstechno.in,2026-04-24 12:00:00+00:00
+192,Nordic Industrial GmbH GB-192,GB,United Kingdom,Chemicals,Industrial Epoxy Resin,Tier 2,85.2,93.6,Low,7865139.16,20,14892,Active,procurement@nordicindustrialgm.gb,2024-12-25 12:00:00+00:00
+193,Shenzhen Silicon Inc FR-193,FR,France,Electronics,Optical Quartz Glass,Tier 1,93.2,96.2,Low,19180217.09,5,17436,Active,procurement@shenzhensiliconinc.fr,2026-03-14 12:00:00+00:00
+194,Bavarian Dynamic Ltd MX-194,MX,Mexico,Mechanical,Stainless Steel 316L,Tier 1,91.6,96.8,Low,6207836.79,15,32873,Active,procurement@bavariandynamicltd.mx,2026-02-15 12:00:00+00:00
+195,Pacific Robotics Industries US-195,US,United States,Chemicals,Lithium Carbonate,Tier 2,81.4,92.4,Low,69264450.16,32,19250,Active,procurement@pacificroboticsind.us,2025-10-11 12:00:00+00:00
+196,Solaria Semiconductors Group DE-196,DE,Germany,Semiconductors,Semiconductor Silicon,Tier 2,87.1,84.3,Low,4993980.16,26,11096,Active,procurement@solariasemiconduct.de,2025-06-06 12:00:00+00:00
+197,Kyoto Electro AG TW-197,TW,Taiwan,Raw Materials,Copper Cathode,Tier 2,90.7,89.6,Low,25112535.0,22,25609,Active,procurement@kyotoelectroagtw19.tw,2025-09-09 12:00:00+00:00
+198,Seoul Systems Corp JP-198,JP,Japan,Raw Materials,High Purity Aluminum,Tier 2,86.2,69.2,Medium,5081676.84,16,39065,Active,procurement@seoulsystemscorpjp.jp,2026-04-29 12:00:00+00:00
+199,Montreal Automation Technologies KR-199,KR,South Korea,Raw Materials,Rare Earth Neodymium,Tier 2,87.4,87.1,Low,282577372.55,37,14899,Onboarding,procurement@montrealautomation.kr,2025-09-21 12:00:00+00:00
+200,Vanguard Precision GmbH CN-200,CN,China,Raw Materials,Titanium Alloy Ingot,Tier 1,96.1,92.4,Low,87053707.57,11,11758,Active,procurement@vanguardprecisiong.cn,2025-02-27 12:00:00+00:00
+201,Vertex Polymer Inc SE-201,SE,Sweden,Chemicals,Cobalt Sulfate,Tier 2,89.5,90.8,Low,79543552.13,19,27018,Active,procurement@vertexpolymerincse.se,2025-03-23 12:00:00+00:00
+202,Quantum Alloys Ltd VN-202,VN,Vietnam,Raw Materials,Nickel Cathode,Tier 2,82.3,77.7,Medium,61624857.04,13,18087,Active,procurement@quantumalloysltdvn.vn,2025-07-01 12:00:00+00:00
+203,Aether Composites Industries AU-203,AU,Australia,Packaging,Carbon Fiber Tow,Tier 3,80.8,89.0,Low,35264824.55,25,18830,Active,procurement@aethercompositesin.au,2025-12-29 12:00:00+00:00
+204,Helios Metallurgy Group CA-204,CA,Canada,Semiconductors,Silicon Carbide Wafer,Tier 3,82.9,81.8,Medium,9459288.31,29,33077,Active,procurement@heliosmetallurgygr.ca,2026-03-17 12:00:00+00:00
+205,Titan Foundry AG SG-205,SG,Singapore,Packaging,Polyimide Film,Tier 1,91.4,92.9,Low,15704400.36,10,19798,Active,procurement@titanfoundryagsg20.sg,2025-09-18 12:00:00+00:00
+206,Atlas Components Corp IN-206,IN,India,Electronics,Gallium Nitride Substrate,Tier 2,91.0,79.0,Low,15569233.69,20,11358,Active,procurement@atlascomponentscor.in,2026-03-01 12:00:00+00:00
+207,Zenith Micro-Optics Technologies GB-207,GB,United Kingdom,Chemicals,Industrial Epoxy Resin,Tier 2,79.1,85.3,Low,7217971.23,35,5505,Active,procurement@zenithmicroopticst.gb,2025-10-11 12:00:00+00:00
+208,Meridian Rare Earth GmbH FR-208,FR,France,Electronics,Optical Quartz Glass,Tier 1,85.6,83.7,Low,20888705.86,15,26995,Active,procurement@meridianrareearthg.fr,2025-06-22 12:00:00+00:00
+209,Polaris Materials Inc MX-209,MX,Mexico,Mechanical,Stainless Steel 316L,Tier 3,70.0,76.2,Medium,5892878.38,32,31607,Active,procurement@polarismaterialsin.mx,2026-04-22 12:00:00+00:00
+210,Kinetix Photonics Ltd US-210,US,United States,Chemicals,Lithium Carbonate,Tier 1,85.0,96.4,Low,30604388.0,17,27488,Active,procurement@kinetixphotonicslt.us,2025-03-10 12:00:00+00:00
+211,Orion Ceramics Industries DE-211,DE,Germany,Semiconductors,Semiconductor Silicon,Tier 1,90.0,97.1,Low,6724432.56,5,9148,Active,procurement@orionceramicsindus.de,2025-02-09 12:00:00+00:00
+212,Nova Industrial Group TW-212,TW,Taiwan,Raw Materials,Copper Cathode,Tier 1,95.0,92.4,Low,26856774.71,22,39809,Active,procurement@novaindustrialgrou.tw,2025-08-08 12:00:00+00:00
+213,Cobalt Silicon AG JP-213,JP,Japan,Raw Materials,High Purity Aluminum,Tier 1,95.7,84.4,Low,6822869.28,9,7079,Active,procurement@cobaltsiliconagjp2.jp,2025-03-11 12:00:00+00:00
+214,Summit Dynamic Corp KR-214,KR,South Korea,Raw Materials,Rare Earth Neodymium,Tier 2,91.2,90.0,Low,349977750.93,23,15479,Active,procurement@summitdynamiccorpk.kr,2025-06-04 12:00:00+00:00
+215,Apex Robotics Technologies CN-215,CN,China,Raw Materials,Titanium Alloy Ingot,Tier 2,85.3,79.1,Medium,78857553.34,24,29483,Active,procurement@apexroboticstechno.cn,2026-01-19 12:00:00+00:00
+216,Nordic Semiconductors GmbH SE-216,SE,Sweden,Chemicals,Cobalt Sulfate,Tier 2,87.9,77.5,Low,119344884.57,16,17722,Active,procurement@nordicsemiconducto.se,2024-12-15 12:00:00+00:00
+217,Shenzhen Electro Inc VN-217,VN,Vietnam,Raw Materials,Nickel Cathode,Tier 1,99.0,92.2,Low,22875926.07,17,16843,Active,procurement@shenzhenelectroinc.vn,2025-04-27 12:00:00+00:00
+218,Bavarian Systems Ltd AU-218,AU,Australia,Packaging,Carbon Fiber Tow,Tier 1,98.0,87.6,Low,33946719.49,11,23425,Active,procurement@bavariansystemsltd.au,2025-06-23 12:00:00+00:00
+219,Pacific Automation Industries CA-219,CA,Canada,Semiconductors,Silicon Carbide Wafer,Tier 3,83.4,79.3,Medium,13807688.05,35,8044,Active,procurement@pacificautomationi.ca,2025-04-23 12:00:00+00:00
+220,Solaria Precision Group SG-220,SG,Singapore,Packaging,Polyimide Film,Tier 1,99.3,85.2,Low,16152654.87,12,11728,Active,procurement@solariaprecisiongr.sg,2025-04-01 12:00:00+00:00

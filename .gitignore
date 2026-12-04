@@ -1,8 +1,15 @@
-.DS_Store
 .env
-.venv/
+.env.*
+!.env.example
 __pycache__/
 *.py[cod]
+.venv/
+venv/
 .pytest_cache/
+*.db
+*.db-*
+*.db.*
+backend/data/uploads/
 frontend/node_modules/
 frontend/dist/
+frontend/.vite/

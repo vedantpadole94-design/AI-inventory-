@@ -1,0 +1,301 @@
+id,company_name,industry,tier,total_spend,satisfaction_score,created_at
+1,Nordic Aerospace Partners #001,Aerospace,Enterprise,3184008.73,92.7,2025-10-13 12:00:00+00:00
+2,Shenzhen Robotics Partners #002,Robotics,Enterprise,1017539.63,93.9,2026-04-20 12:00:00+00:00
+3,Bavarian Industrial Partners #003,Industrial Automation,Enterprise,541830.29,91.6,2025-12-15 12:00:00+00:00
+4,Pacific Consumer Partners #004,Consumer Electronics,Enterprise,848438.0,87.8,2026-02-09 12:00:00+00:00
+5,Solaria Clean Partners #005,Clean Energy,Enterprise,1445247.94,91.3,2026-07-21 12:00:00+00:00
+6,Kyoto Medical Partners #006,Medical Devices,Enterprise,2266236.16,96.7,2026-06-12 12:00:00+00:00
+7,Seoul Automotive Partners #007,Automotive,Enterprise,801395.61,94.7,2025-10-24 12:00:00+00:00
+8,Montreal Aerospace Partners #008,Aerospace,Enterprise,2981462.18,99.6,2025-06-25 12:00:00+00:00
+9,Vanguard Robotics Partners #009,Robotics,Enterprise,252833.08,97.8,2025-11-30 12:00:00+00:00
+10,Vertex Industrial Partners #010,Industrial Automation,Enterprise,2196694.02,94.5,2026-03-31 12:00:00+00:00
+11,Quantum Consumer Partners #011,Consumer Electronics,Enterprise,518762.94,95.0,2026-06-13 12:00:00+00:00
+12,Aether Clean Partners #012,Clean Energy,Enterprise,2571042.38,97.4,2025-05-12 12:00:00+00:00
+13,Helios Medical Partners #013,Medical Devices,Enterprise,3078239.23,93.3,2025-04-18 12:00:00+00:00
+14,Titan Automotive Partners #014,Automotive,Enterprise,2886130.33,85.6,2025-08-19 12:00:00+00:00
+15,Atlas Aerospace Partners #015,Aerospace,Enterprise,483026.14,88.8,2026-03-29 12:00:00+00:00
+16,Zenith Robotics Partners #016,Robotics,Enterprise,1808047.07,98.1,2025-12-20 12:00:00+00:00
+17,Meridian Industrial Partners #017,Industrial Automation,Enterprise,1431248.28,91.6,2025-04-30 12:00:00+00:00
+18,Polaris Consumer Partners #018,Consumer Electronics,Enterprise,923799.68,95.9,2025-05-25 12:00:00+00:00
+19,Kinetix Clean Partners #019,Clean Energy,Enterprise,2398663.74,93.2,2025-07-23 12:00:00+00:00
+20,Orion Medical Partners #020,Medical Devices,Enterprise,2799694.32,87.8,2026-05-29 12:00:00+00:00
+21,Nova Automotive Partners #021,Automotive,Enterprise,2548680.26,94.5,2026-06-15 12:00:00+00:00
+22,Cobalt Aerospace Partners #022,Aerospace,Enterprise,1284013.31,93.6,2025-04-19 12:00:00+00:00
+23,Summit Robotics Partners #023,Robotics,Enterprise,1700849.96,98.2,2026-05-12 12:00:00+00:00
+24,Apex Industrial Partners #024,Industrial Automation,Enterprise,1490322.21,94.0,2026-07-17 12:00:00+00:00
+25,Nordic Consumer Partners #025,Consumer Electronics,Enterprise,1051455.48,91.6,2025-10-31 12:00:00+00:00
+26,Shenzhen Clean Partners #026,Clean Energy,Enterprise,3431526.61,94.5,2026-02-19 12:00:00+00:00
+27,Bavarian Medical Partners #027,Medical Devices,Enterprise,1110515.62,93.2,2026-05-20 12:00:00+00:00
+28,Pacific Automotive Partners #028,Automotive,Enterprise,2153760.91,95.3,2026-03-15 12:00:00+00:00
+29,Solaria Aerospace Partners #029,Aerospace,Enterprise,2917216.3,93.0,2026-01-13 12:00:00+00:00
+30,Kyoto Robotics Partners #030,Robotics,Enterprise,2514758.91,92.1,2026-05-13 12:00:00+00:00
+31,Seoul Industrial Partners #031,Industrial Automation,Enterprise,1774969.37,91.8,2026-01-15 12:00:00+00:00
+32,Montreal Consumer Partners #032,Consumer Electronics,Enterprise,3038642.79,94.9,2026-03-09 12:00:00+00:00
+33,Vanguard Clean Partners #033,Clean Energy,Enterprise,1435811.92,97.1,2025-06-17 12:00:00+00:00
+34,Vertex Medical Partners #034,Medical Devices,Enterprise,2643993.67,93.5,2026-08-08 12:00:00+00:00
+35,Quantum Automotive Partners #035,Automotive,Enterprise,3043802.21,92.1,2026-04-04 12:00:00+00:00
+36,Aether Aerospace Partners #036,Aerospace,Enterprise,1897021.22,92.4,2026-05-15 12:00:00+00:00
+37,Helios Robotics Partners #037,Robotics,Enterprise,920293.12,87.9,2026-02-07 12:00:00+00:00
+38,Titan Industrial Partners #038,Industrial Automation,Enterprise,3358122.31,92.3,2026-08-20 12:00:00+00:00
+39,Atlas Consumer Partners #039,Consumer Electronics,Enterprise,2253616.41,85.9,2025-05-17 12:00:00+00:00
+40,Zenith Clean Partners #040,Clean Energy,Enterprise,1708377.67,92.4,2025-12-05 12:00:00+00:00
+41,Meridian Medical Partners #041,Medical Devices,Enterprise,2270302.11,97.6,2026-08-25 12:00:00+00:00
+42,Polaris Automotive Partners #042,Automotive,Enterprise,2856193.11,86.0,2025-06-07 12:00:00+00:00
+43,Kinetix Aerospace Partners #043,Aerospace,Enterprise,2058843.8,93.6,2026-04-21 12:00:00+00:00
+44,Orion Robotics Partners #044,Robotics,Enterprise,3167892.99,92.0,2025-04-25 12:00:00+00:00
+45,Nova Industrial Partners #045,Industrial Automation,Enterprise,1215997.62,96.1,2026-04-07 12:00:00+00:00
+46,Cobalt Consumer Partners #046,Consumer Electronics,Enterprise,387804.76,89.1,2026-05-17 12:00:00+00:00
+47,Summit Clean Partners #047,Clean Energy,Enterprise,323861.51,99.9,2026-07-20 12:00:00+00:00
+48,Apex Medical Partners #048,Medical Devices,Enterprise,533293.92,90.7,2026-07-27 12:00:00+00:00
+49,Nordic Automotive Partners #049,Automotive,Enterprise,2064421.54,94.3,2026-08-15 12:00:00+00:00
+50,Shenzhen Aerospace Partners #050,Aerospace,Enterprise,3097038.74,93.9,2025-10-16 12:00:00+00:00
+51,Bavarian Robotics Partners #051,Robotics,Enterprise,1865667.82,89.0,2026-02-03 12:00:00+00:00
+52,Pacific Industrial Partners #052,Industrial Automation,Enterprise,1263538.27,89.2,2026-01-17 12:00:00+00:00
+53,Solaria Consumer Partners #053,Consumer Electronics,Enterprise,660422.24,91.1,2025-07-31 12:00:00+00:00
+54,Kyoto Clean Partners #054,Clean Energy,Enterprise,605077.89,99.2,2026-04-23 12:00:00+00:00
+55,Seoul Medical Partners #055,Medical Devices,Enterprise,2959879.92,89.4,2025-05-05 12:00:00+00:00
+56,Montreal Automotive Partners #056,Automotive,Enterprise,3008920.94,92.0,2025-09-18 12:00:00+00:00
+57,Vanguard Aerospace Partners #057,Aerospace,Enterprise,2696383.47,92.3,2025-08-15 12:00:00+00:00
+58,Vertex Robotics Partners #058,Robotics,Enterprise,2436042.97,91.8,2026-05-15 12:00:00+00:00
+59,Quantum Industrial Partners #059,Industrial Automation,Enterprise,1088965.69,92.0,2026-04-29 12:00:00+00:00
+60,Aether Consumer Partners #060,Consumer Electronics,Enterprise,1975656.7,99.9,2026-04-08 12:00:00+00:00
+61,Helios Clean Partners #061,Clean Energy,Enterprise,2167347.03,90.4,2025-05-19 12:00:00+00:00
+62,Titan Medical Partners #062,Medical Devices,Enterprise,2451908.41,91.3,2026-06-26 12:00:00+00:00
+63,Atlas Automotive Partners #063,Automotive,Enterprise,2414451.38,90.3,2025-08-15 12:00:00+00:00
+64,Zenith Aerospace Partners #064,Aerospace,Enterprise,1478900.15,89.7,2026-01-18 12:00:00+00:00
+65,Meridian Robotics Partners #065,Robotics,Enterprise,840498.31,90.8,2025-07-05 12:00:00+00:00
+66,Polaris Industrial Partners #066,Industrial Automation,Enterprise,890752.3,92.9,2025-08-20 12:00:00+00:00
+67,Kinetix Consumer Partners #067,Consumer Electronics,Enterprise,1946630.14,94.3,2025-04-30 12:00:00+00:00
+68,Orion Clean Partners #068,Clean Energy,Enterprise,1787244.25,97.9,2026-01-04 12:00:00+00:00
+69,Nova Medical Partners #069,Medical Devices,Enterprise,3253659.48,89.3,2025-05-01 12:00:00+00:00
+70,Cobalt Automotive Partners #070,Automotive,Enterprise,2138829.62,99.1,2025-12-07 12:00:00+00:00
+71,Summit Aerospace Partners #071,Aerospace,Enterprise,325728.15,94.3,2025-09-27 12:00:00+00:00
+72,Apex Robotics Partners #072,Robotics,Enterprise,3232162.65,96.4,2025-12-31 12:00:00+00:00
+73,Nordic Industrial Partners #073,Industrial Automation,Enterprise,1681656.23,97.9,2025-12-15 12:00:00+00:00
+74,Shenzhen Consumer Partners #074,Consumer Electronics,Enterprise,698624.75,97.6,2026-01-16 12:00:00+00:00
+75,Bavarian Clean Partners #075,Clean Energy,Enterprise,405541.38,94.0,2025-10-08 12:00:00+00:00
+76,Pacific Medical Partners #076,Medical Devices,Enterprise,2710809.63,87.5,2026-01-25 12:00:00+00:00
+77,Solaria Automotive Partners #077,Automotive,Enterprise,189949.88,92.9,2025-04-23 12:00:00+00:00
+78,Kyoto Aerospace Partners #078,Aerospace,Enterprise,3298480.89,92.4,2026-06-16 12:00:00+00:00
+79,Seoul Robotics Partners #079,Robotics,Enterprise,2223106.12,95.5,2026-02-13 12:00:00+00:00
+80,Montreal Industrial Partners #080,Industrial Automation,Enterprise,1489924.4,94.3,2025-10-10 12:00:00+00:00
+81,Vanguard Consumer Partners #081,Consumer Electronics,Enterprise,868922.61,95.7,2025-05-09 12:00:00+00:00
+82,Vertex Clean Partners #082,Clean Energy,Enterprise,2665838.57,97.4,2025-12-21 12:00:00+00:00
+83,Quantum Medical Partners #083,Medical Devices,Enterprise,3495993.85,87.1,2025-08-28 12:00:00+00:00
+84,Aether Automotive Partners #084,Automotive,Enterprise,936481.16,94.6,2026-04-09 12:00:00+00:00
+85,Helios Aerospace Partners #085,Aerospace,Enterprise,2071961.02,96.3,2026-08-29 12:00:00+00:00
+86,Titan Robotics Partners #086,Robotics,Enterprise,1881564.45,93.1,2025-04-15 12:00:00+00:00
+87,Atlas Industrial Partners #087,Industrial Automation,Enterprise,3021099.26,96.7,2026-03-22 12:00:00+00:00
+88,Zenith Consumer Partners #088,Consumer Electronics,Enterprise,1887612.71,90.9,2026-05-22 12:00:00+00:00
+89,Meridian Clean Partners #089,Clean Energy,Enterprise,1116951.1,97.0,2026-05-02 12:00:00+00:00
+90,Polaris Medical Partners #090,Medical Devices,Enterprise,3448859.7,93.2,2025-04-18 12:00:00+00:00
+91,Kinetix Automotive Partners #091,Automotive,Mid-Market,364340.55,94.2,2026-08-14 12:00:00+00:00
+92,Orion Aerospace Partners #092,Aerospace,Mid-Market,257595.21,96.0,2026-03-23 12:00:00+00:00
+93,Nova Robotics Partners #093,Robotics,Mid-Market,239838.7,94.8,2026-02-04 12:00:00+00:00
+94,Cobalt Industrial Partners #094,Industrial Automation,Mid-Market,343399.02,90.8,2026-02-06 12:00:00+00:00
+95,Summit Consumer Partners #095,Consumer Electronics,Mid-Market,165537.72,94.0,2026-01-26 12:00:00+00:00
+96,Apex Clean Partners #096,Clean Energy,Mid-Market,386471.37,89.4,2026-05-29 12:00:00+00:00
+97,Nordic Medical Partners #097,Medical Devices,Mid-Market,121843.81,94.1,2025-04-18 12:00:00+00:00
+98,Shenzhen Automotive Partners #098,Automotive,Mid-Market,33991.3,96.3,2025-11-24 12:00:00+00:00
+99,Bavarian Aerospace Partners #099,Aerospace,Mid-Market,100225.6,94.8,2025-06-05 12:00:00+00:00
+100,Pacific Robotics Partners #100,Robotics,Mid-Market,52602.38,95.7,2026-04-15 12:00:00+00:00
+101,Solaria Industrial Partners #101,Industrial Automation,Mid-Market,272234.1,93.4,2026-08-22 12:00:00+00:00
+102,Kyoto Consumer Partners #102,Consumer Electronics,Mid-Market,91043.78,89.1,2025-06-27 12:00:00+00:00
+103,Seoul Clean Partners #103,Clean Energy,Mid-Market,213992.41,90.2,2026-02-19 12:00:00+00:00
+104,Montreal Medical Partners #104,Medical Devices,Mid-Market,366169.71,95.0,2026-07-28 12:00:00+00:00
+105,Vanguard Automotive Partners #105,Automotive,Mid-Market,29682.08,93.3,2025-11-04 12:00:00+00:00
+106,Vertex Aerospace Partners #106,Aerospace,Mid-Market,258534.79,94.8,2025-05-30 12:00:00+00:00
+107,Quantum Robotics Partners #107,Robotics,Mid-Market,111185.94,92.0,2026-06-23 12:00:00+00:00
+108,Aether Industrial Partners #108,Industrial Automation,Mid-Market,279756.39,90.3,2025-08-29 12:00:00+00:00
+109,Helios Consumer Partners #109,Consumer Electronics,Mid-Market,234977.03,96.6,2025-05-21 12:00:00+00:00
+110,Titan Clean Partners #110,Clean Energy,Mid-Market,177858.17,88.3,2026-01-02 12:00:00+00:00
+111,Atlas Medical Partners #111,Medical Devices,Mid-Market,44534.38,99.0,2025-12-31 12:00:00+00:00
+112,Zenith Automotive Partners #112,Automotive,Mid-Market,32836.07,87.0,2025-09-05 12:00:00+00:00
+113,Meridian Aerospace Partners #113,Aerospace,Mid-Market,298704.0,90.3,2025-10-15 12:00:00+00:00
+114,Polaris Robotics Partners #114,Robotics,Mid-Market,369470.88,95.9,2025-08-02 12:00:00+00:00
+115,Kinetix Industrial Partners #115,Industrial Automation,Mid-Market,68689.02,91.3,2025-10-21 12:00:00+00:00
+116,Orion Consumer Partners #116,Consumer Electronics,Mid-Market,129365.57,93.1,2025-10-30 12:00:00+00:00
+117,Nova Clean Partners #117,Clean Energy,Mid-Market,120025.89,88.6,2026-06-12 12:00:00+00:00
+118,Cobalt Medical Partners #118,Medical Devices,Mid-Market,100083.47,90.2,2026-02-03 12:00:00+00:00
+119,Summit Automotive Partners #119,Automotive,Mid-Market,418416.83,97.7,2025-10-27 12:00:00+00:00
+120,Apex Aerospace Partners #120,Aerospace,Mid-Market,32590.91,96.2,2025-05-16 12:00:00+00:00
+121,Nordic Robotics Partners #121,Robotics,Mid-Market,429569.74,94.1,2025-06-14 12:00:00+00:00
+122,Shenzhen Industrial Partners #122,Industrial Automation,Mid-Market,437335.67,95.5,2025-08-09 12:00:00+00:00
+123,Bavarian Consumer Partners #123,Consumer Electronics,Mid-Market,437551.82,95.8,2025-07-27 12:00:00+00:00
+124,Pacific Clean Partners #124,Clean Energy,Mid-Market,386160.41,98.2,2026-07-25 12:00:00+00:00
+125,Solaria Medical Partners #125,Medical Devices,Mid-Market,286263.12,91.8,2025-10-12 12:00:00+00:00
+126,Kyoto Automotive Partners #126,Automotive,Mid-Market,90271.41,88.9,2025-11-15 12:00:00+00:00
+127,Seoul Aerospace Partners #127,Aerospace,Mid-Market,56882.36,97.6,2026-06-01 12:00:00+00:00
+128,Montreal Robotics Partners #128,Robotics,Mid-Market,225799.19,93.8,2025-06-27 12:00:00+00:00
+129,Vanguard Industrial Partners #129,Industrial Automation,Mid-Market,157691.07,92.0,2026-06-28 12:00:00+00:00
+130,Vertex Consumer Partners #130,Consumer Electronics,Mid-Market,181820.14,96.6,2025-08-25 12:00:00+00:00
+131,Quantum Clean Partners #131,Clean Energy,Mid-Market,118321.33,92.6,2025-11-04 12:00:00+00:00
+132,Aether Medical Partners #132,Medical Devices,Mid-Market,337012.2,89.3,2025-05-10 12:00:00+00:00
+133,Helios Automotive Partners #133,Automotive,Mid-Market,390313.48,93.9,2026-05-24 12:00:00+00:00
+134,Titan Aerospace Partners #134,Aerospace,Mid-Market,127722.33,91.2,2025-06-25 12:00:00+00:00
+135,Atlas Robotics Partners #135,Robotics,Mid-Market,418834.96,94.3,2026-07-16 12:00:00+00:00
+136,Zenith Industrial Partners #136,Industrial Automation,Mid-Market,444607.86,92.7,2025-09-14 12:00:00+00:00
+137,Meridian Consumer Partners #137,Consumer Electronics,Mid-Market,62570.97,91.4,2025-06-22 12:00:00+00:00
+138,Polaris Clean Partners #138,Clean Energy,Mid-Market,55278.9,99.9,2026-03-13 12:00:00+00:00
+139,Kinetix Medical Partners #139,Medical Devices,Mid-Market,345352.54,94.9,2025-12-16 12:00:00+00:00
+140,Orion Automotive Partners #140,Automotive,Mid-Market,384422.25,94.8,2026-03-16 12:00:00+00:00
+141,Nova Aerospace Partners #141,Aerospace,Mid-Market,383161.09,97.2,2025-07-21 12:00:00+00:00
+142,Cobalt Robotics Partners #142,Robotics,Mid-Market,301587.7,91.9,2025-05-04 12:00:00+00:00
+143,Summit Industrial Partners #143,Industrial Automation,Mid-Market,401164.52,91.8,2026-04-11 12:00:00+00:00
+144,Apex Consumer Partners #144,Consumer Electronics,Mid-Market,89893.31,91.4,2026-06-22 12:00:00+00:00
+145,Nordic Clean Partners #145,Clean Energy,Mid-Market,45133.32,94.8,2026-01-14 12:00:00+00:00
+146,Shenzhen Medical Partners #146,Medical Devices,Mid-Market,212457.91,96.8,2026-06-23 12:00:00+00:00
+147,Bavarian Automotive Partners #147,Automotive,Mid-Market,246797.48,92.9,2026-01-28 12:00:00+00:00
+148,Pacific Aerospace Partners #148,Aerospace,Mid-Market,286114.1,89.3,2026-08-17 12:00:00+00:00
+149,Solaria Robotics Partners #149,Robotics,Mid-Market,301817.37,87.4,2026-02-04 12:00:00+00:00
+150,Kyoto Industrial Partners #150,Industrial Automation,Mid-Market,130525.06,95.7,2026-08-26 12:00:00+00:00
+151,Seoul Consumer Partners #151,Consumer Electronics,Mid-Market,192480.59,92.0,2026-08-31 12:00:00+00:00
+152,Montreal Clean Partners #152,Clean Energy,Mid-Market,250437.5,91.2,2026-02-22 12:00:00+00:00
+153,Vanguard Medical Partners #153,Medical Devices,Mid-Market,34278.34,94.7,2025-08-13 12:00:00+00:00
+154,Vertex Automotive Partners #154,Automotive,Mid-Market,204044.05,89.2,2026-03-11 12:00:00+00:00
+155,Quantum Aerospace Partners #155,Aerospace,Mid-Market,357698.74,95.9,2026-03-21 12:00:00+00:00
+156,Aether Robotics Partners #156,Robotics,Mid-Market,280583.42,94.3,2026-08-22 12:00:00+00:00
+157,Helios Industrial Partners #157,Industrial Automation,Mid-Market,146043.23,95.1,2025-12-21 12:00:00+00:00
+158,Titan Consumer Partners #158,Consumer Electronics,Mid-Market,419894.12,99.9,2025-10-15 12:00:00+00:00
+159,Atlas Clean Partners #159,Clean Energy,Mid-Market,42997.1,91.7,2025-05-01 12:00:00+00:00
+160,Zenith Medical Partners #160,Medical Devices,Mid-Market,87365.87,89.1,2025-11-28 12:00:00+00:00
+161,Meridian Automotive Partners #161,Automotive,Mid-Market,444750.17,93.7,2026-07-25 12:00:00+00:00
+162,Polaris Aerospace Partners #162,Aerospace,Mid-Market,383128.21,96.2,2026-01-15 12:00:00+00:00
+163,Kinetix Robotics Partners #163,Robotics,Mid-Market,228914.36,99.9,2026-04-07 12:00:00+00:00
+164,Orion Industrial Partners #164,Industrial Automation,Mid-Market,80641.56,94.6,2026-01-03 12:00:00+00:00
+165,Nova Consumer Partners #165,Consumer Electronics,Mid-Market,239227.16,91.7,2025-11-27 12:00:00+00:00
+166,Cobalt Clean Partners #166,Clean Energy,Mid-Market,420294.85,94.1,2026-01-29 12:00:00+00:00
+167,Summit Medical Partners #167,Medical Devices,Mid-Market,437732.44,94.5,2025-06-10 12:00:00+00:00
+168,Apex Automotive Partners #168,Automotive,Mid-Market,390300.59,88.8,2025-12-19 12:00:00+00:00
+169,Nordic Aerospace Partners #169,Aerospace,Mid-Market,143782.13,84.9,2025-06-20 12:00:00+00:00
+170,Shenzhen Robotics Partners #170,Robotics,Mid-Market,250557.4,98.6,2026-02-16 12:00:00+00:00
+171,Bavarian Industrial Partners #171,Industrial Automation,Mid-Market,104255.4,96.3,2026-05-24 12:00:00+00:00
+172,Pacific Consumer Partners #172,Consumer Electronics,Mid-Market,191531.03,96.6,2026-08-18 12:00:00+00:00
+173,Solaria Clean Partners #173,Clean Energy,Mid-Market,314014.85,97.5,2025-12-18 12:00:00+00:00
+174,Kyoto Medical Partners #174,Medical Devices,Mid-Market,136977.06,97.2,2025-09-23 12:00:00+00:00
+175,Seoul Automotive Partners #175,Automotive,Mid-Market,173265.78,99.9,2026-01-11 12:00:00+00:00
+176,Montreal Aerospace Partners #176,Aerospace,Mid-Market,178552.03,90.5,2026-01-08 12:00:00+00:00
+177,Vanguard Robotics Partners #177,Robotics,Mid-Market,268079.02,95.7,2026-08-12 12:00:00+00:00
+178,Vertex Industrial Partners #178,Industrial Automation,Mid-Market,170626.38,96.7,2025-05-31 12:00:00+00:00
+179,Quantum Consumer Partners #179,Consumer Electronics,Mid-Market,235205.1,98.1,2025-05-05 12:00:00+00:00
+180,Aether Clean Partners #180,Clean Energy,Mid-Market,342522.12,94.2,2026-05-04 12:00:00+00:00
+181,Helios Medical Partners #181,Medical Devices,Mid-Market,367951.3,92.3,2026-05-10 12:00:00+00:00
+182,Titan Automotive Partners #182,Automotive,Mid-Market,326902.66,90.2,2025-10-28 12:00:00+00:00
+183,Atlas Aerospace Partners #183,Aerospace,Mid-Market,446943.38,99.9,2025-12-08 12:00:00+00:00
+184,Zenith Robotics Partners #184,Robotics,Mid-Market,245646.07,92.9,2026-06-11 12:00:00+00:00
+185,Meridian Industrial Partners #185,Industrial Automation,Mid-Market,100612.81,97.4,2026-03-09 12:00:00+00:00
+186,Polaris Consumer Partners #186,Consumer Electronics,Mid-Market,419259.07,93.3,2026-08-26 12:00:00+00:00
+187,Kinetix Clean Partners #187,Clean Energy,Mid-Market,41813.09,89.1,2025-08-11 12:00:00+00:00
+188,Orion Medical Partners #188,Medical Devices,Mid-Market,141410.12,94.2,2026-05-03 12:00:00+00:00
+189,Nova Automotive Partners #189,Automotive,Mid-Market,107000.24,93.9,2026-02-01 12:00:00+00:00
+190,Cobalt Aerospace Partners #190,Aerospace,Mid-Market,169078.29,90.8,2026-02-18 12:00:00+00:00
+191,Summit Robotics Partners #191,Robotics,Mid-Market,63135.79,95.4,2026-05-10 12:00:00+00:00
+192,Apex Industrial Partners #192,Industrial Automation,Mid-Market,346576.01,97.6,2026-05-22 12:00:00+00:00
+193,Nordic Consumer Partners #193,Consumer Electronics,Mid-Market,419623.62,93.7,2025-07-22 12:00:00+00:00
+194,Shenzhen Clean Partners #194,Clean Energy,Mid-Market,158697.17,95.6,2025-12-05 12:00:00+00:00
+195,Bavarian Medical Partners #195,Medical Devices,Mid-Market,350021.59,96.2,2026-01-01 12:00:00+00:00
+196,Pacific Automotive Partners #196,Automotive,Mid-Market,209598.43,94.3,2025-06-03 12:00:00+00:00
+197,Solaria Aerospace Partners #197,Aerospace,Mid-Market,367719.46,97.0,2026-07-30 12:00:00+00:00
+198,Kyoto Robotics Partners #198,Robotics,Mid-Market,65095.14,99.4,2025-05-17 12:00:00+00:00
+199,Seoul Industrial Partners #199,Industrial Automation,Mid-Market,352288.56,88.0,2026-04-14 12:00:00+00:00
+200,Montreal Consumer Partners #200,Consumer Electronics,Mid-Market,39526.25,93.0,2025-10-03 12:00:00+00:00
+201,Vanguard Clean Partners #201,Clean Energy,Mid-Market,364669.74,98.9,2025-12-12 12:00:00+00:00
+202,Vertex Medical Partners #202,Medical Devices,Mid-Market,66600.39,94.7,2025-06-23 12:00:00+00:00
+203,Quantum Automotive Partners #203,Automotive,Mid-Market,201025.45,95.7,2025-10-01 12:00:00+00:00
+204,Aether Aerospace Partners #204,Aerospace,Mid-Market,137715.72,95.7,2026-01-17 12:00:00+00:00
+205,Helios Robotics Partners #205,Robotics,Mid-Market,205668.62,94.2,2026-05-31 12:00:00+00:00
+206,Titan Industrial Partners #206,Industrial Automation,Mid-Market,404840.83,96.7,2026-04-18 12:00:00+00:00
+207,Atlas Consumer Partners #207,Consumer Electronics,Mid-Market,164318.28,94.2,2026-08-07 12:00:00+00:00
+208,Zenith Clean Partners #208,Clean Energy,Mid-Market,134383.23,93.9,2026-02-01 12:00:00+00:00
+209,Meridian Medical Partners #209,Medical Devices,Mid-Market,89515.74,99.9,2025-10-27 12:00:00+00:00
+210,Polaris Automotive Partners #210,Automotive,Mid-Market,200698.5,97.7,2025-11-18 12:00:00+00:00
+211,Kinetix Aerospace Partners #211,Aerospace,SMB,134106.75,99.9,2026-08-30 12:00:00+00:00
+212,Orion Robotics Partners #212,Robotics,SMB,436227.04,91.2,2025-07-29 12:00:00+00:00
+213,Nova Industrial Partners #213,Industrial Automation,SMB,85394.17,94.9,2025-11-22 12:00:00+00:00
+214,Cobalt Consumer Partners #214,Consumer Electronics,SMB,372746.62,98.4,2026-06-08 12:00:00+00:00
+215,Summit Clean Partners #215,Clean Energy,SMB,136965.96,92.8,2025-05-11 12:00:00+00:00
+216,Apex Medical Partners #216,Medical Devices,SMB,264641.52,91.5,2026-07-06 12:00:00+00:00
+217,Nordic Automotive Partners #217,Automotive,SMB,50010.63,90.7,2026-06-02 12:00:00+00:00
+218,Shenzhen Aerospace Partners #218,Aerospace,SMB,53699.11,94.4,2025-07-13 12:00:00+00:00
+219,Bavarian Robotics Partners #219,Robotics,SMB,134886.8,96.6,2026-02-21 12:00:00+00:00
+220,Pacific Industrial Partners #220,Industrial Automation,SMB,423246.86,94.8,2026-07-04 12:00:00+00:00
+221,Solaria Consumer Partners #221,Consumer Electronics,SMB,104039.13,95.2,2026-07-03 12:00:00+00:00
+222,Kyoto Clean Partners #222,Clean Energy,SMB,330176.49,91.4,2025-11-07 12:00:00+00:00
+223,Seoul Medical Partners #223,Medical Devices,SMB,91423.81,90.7,2025-08-31 12:00:00+00:00
+224,Montreal Automotive Partners #224,Automotive,SMB,218524.65,98.6,2025-04-11 12:00:00+00:00
+225,Vanguard Aerospace Partners #225,Aerospace,SMB,230009.8,96.1,2025-05-21 12:00:00+00:00
+226,Vertex Robotics Partners #226,Robotics,SMB,73458.16,88.0,2026-07-20 12:00:00+00:00
+227,Quantum Industrial Partners #227,Industrial Automation,SMB,427684.54,91.8,2026-03-20 12:00:00+00:00
+228,Aether Consumer Partners #228,Consumer Electronics,SMB,217291.35,93.0,2026-03-05 12:00:00+00:00
+229,Helios Clean Partners #229,Clean Energy,SMB,105769.22,95.2,2025-06-21 12:00:00+00:00
+230,Titan Medical Partners #230,Medical Devices,SMB,324740.77,95.8,2026-04-26 12:00:00+00:00
+231,Atlas Automotive Partners #231,Automotive,SMB,41469.32,92.7,2026-07-12 12:00:00+00:00
+232,Zenith Aerospace Partners #232,Aerospace,SMB,303570.24,87.5,2026-03-14 12:00:00+00:00
+233,Meridian Robotics Partners #233,Robotics,SMB,428686.84,87.9,2026-02-09 12:00:00+00:00
+234,Polaris Industrial Partners #234,Industrial Automation,SMB,82999.99,92.4,2025-06-13 12:00:00+00:00
+235,Kinetix Consumer Partners #235,Consumer Electronics,SMB,181546.27,95.9,2026-01-07 12:00:00+00:00
+236,Orion Clean Partners #236,Clean Energy,SMB,50768.07,90.5,2026-04-04 12:00:00+00:00
+237,Nova Medical Partners #237,Medical Devices,SMB,133183.46,94.6,2026-05-30 12:00:00+00:00
+238,Cobalt Automotive Partners #238,Automotive,SMB,136305.96,94.0,2026-05-25 12:00:00+00:00
+239,Summit Aerospace Partners #239,Aerospace,SMB,189965.38,91.2,2025-09-14 12:00:00+00:00
+240,Apex Robotics Partners #240,Robotics,SMB,353040.73,94.3,2025-12-04 12:00:00+00:00
+241,Nordic Industrial Partners #241,Industrial Automation,SMB,274695.78,97.8,2026-04-03 12:00:00+00:00
+242,Shenzhen Consumer Partners #242,Consumer Electronics,SMB,411663.97,95.5,2025-12-10 12:00:00+00:00
+243,Bavarian Clean Partners #243,Clean Energy,SMB,49955.44,92.5,2025-04-15 12:00:00+00:00
+244,Pacific Medical Partners #244,Medical Devices,SMB,444352.56,98.5,2025-09-11 12:00:00+00:00
+245,Solaria Automotive Partners #245,Automotive,SMB,64433.82,91.0,2026-08-18 12:00:00+00:00
+246,Kyoto Aerospace Partners #246,Aerospace,SMB,344395.81,93.7,2026-06-30 12:00:00+00:00
+247,Seoul Robotics Partners #247,Robotics,SMB,332458.33,88.8,2025-11-01 12:00:00+00:00
+248,Montreal Industrial Partners #248,Industrial Automation,SMB,285286.71,94.3,2025-10-17 12:00:00+00:00
+249,Vanguard Consumer Partners #249,Consumer Electronics,SMB,383043.38,90.2,2026-08-11 12:00:00+00:00
+250,Vertex Clean Partners #250,Clean Energy,SMB,261380.88,96.0,2026-08-15 12:00:00+00:00
+251,Quantum Medical Partners #251,Medical Devices,SMB,390647.0,95.0,2025-12-27 12:00:00+00:00
+252,Aether Automotive Partners #252,Automotive,SMB,104944.3,89.5,2026-01-31 12:00:00+00:00
+253,Helios Aerospace Partners #253,Aerospace,SMB,324105.52,90.8,2025-09-15 12:00:00+00:00
+254,Titan Robotics Partners #254,Robotics,SMB,402412.22,93.7,2026-07-17 12:00:00+00:00
+255,Atlas Industrial Partners #255,Industrial Automation,SMB,109912.85,92.9,2026-05-27 12:00:00+00:00
+256,Zenith Consumer Partners #256,Consumer Electronics,SMB,325978.41,89.1,2025-04-25 12:00:00+00:00
+257,Meridian Clean Partners #257,Clean Energy,SMB,155742.11,95.7,2025-09-14 12:00:00+00:00
+258,Polaris Medical Partners #258,Medical Devices,SMB,334604.79,91.4,2026-08-13 12:00:00+00:00
+259,Kinetix Automotive Partners #259,Automotive,SMB,27064.37,98.1,2025-04-17 12:00:00+00:00
+260,Orion Aerospace Partners #260,Aerospace,SMB,346513.8,96.4,2025-05-07 12:00:00+00:00
+261,Nova Robotics Partners #261,Robotics,SMB,231569.23,97.6,2026-07-17 12:00:00+00:00
+262,Cobalt Industrial Partners #262,Industrial Automation,SMB,246728.54,94.9,2026-03-21 12:00:00+00:00
+263,Summit Consumer Partners #263,Consumer Electronics,SMB,279221.35,95.9,2025-10-22 12:00:00+00:00
+264,Apex Clean Partners #264,Clean Energy,SMB,58465.9,94.5,2025-04-13 12:00:00+00:00
+265,Nordic Medical Partners #265,Medical Devices,SMB,101800.13,95.7,2026-06-19 12:00:00+00:00
+266,Shenzhen Automotive Partners #266,Automotive,SMB,99178.28,93.3,2026-04-09 12:00:00+00:00
+267,Bavarian Aerospace Partners #267,Aerospace,SMB,235922.72,92.4,2025-06-30 12:00:00+00:00
+268,Pacific Robotics Partners #268,Robotics,SMB,53465.66,96.2,2026-08-17 12:00:00+00:00
+269,Solaria Industrial Partners #269,Industrial Automation,SMB,59117.86,94.4,2026-02-12 12:00:00+00:00
+270,Kyoto Consumer Partners #270,Consumer Electronics,SMB,113807.83,99.9,2025-04-18 12:00:00+00:00
+271,Seoul Clean Partners #271,Clean Energy,SMB,268797.28,87.1,2025-07-05 12:00:00+00:00
+272,Montreal Medical Partners #272,Medical Devices,SMB,185112.49,97.9,2025-11-10 12:00:00+00:00
+273,Vanguard Automotive Partners #273,Automotive,SMB,83896.73,95.6,2026-07-16 12:00:00+00:00
+274,Vertex Aerospace Partners #274,Aerospace,SMB,394000.49,99.9,2025-09-16 12:00:00+00:00
+275,Quantum Robotics Partners #275,Robotics,SMB,266291.88,88.5,2026-03-21 12:00:00+00:00
+276,Aether Industrial Partners #276,Industrial Automation,SMB,54383.72,98.2,2026-06-08 12:00:00+00:00
+277,Helios Consumer Partners #277,Consumer Electronics,SMB,147425.49,98.1,2026-09-02 12:00:00+00:00
+278,Titan Clean Partners #278,Clean Energy,SMB,391582.82,91.4,2026-07-31 12:00:00+00:00
+279,Atlas Medical Partners #279,Medical Devices,SMB,62794.72,92.9,2025-06-06 12:00:00+00:00
+280,Zenith Automotive Partners #280,Automotive,SMB,387792.82,84.3,2026-08-05 12:00:00+00:00
+281,Meridian Aerospace Partners #281,Aerospace,SMB,258016.16,95.3,2026-04-10 12:00:00+00:00
+282,Polaris Robotics Partners #282,Robotics,SMB,232781.78,94.0,2025-07-24 12:00:00+00:00
+283,Kinetix Industrial Partners #283,Industrial Automation,SMB,445364.07,94.9,2025-11-15 12:00:00+00:00
+284,Orion Consumer Partners #284,Consumer Electronics,SMB,46993.64,98.8,2025-07-06 12:00:00+00:00
+285,Nova Clean Partners #285,Clean Energy,SMB,401692.3,95.7,2025-05-22 12:00:00+00:00
+286,Cobalt Medical Partners #286,Medical Devices,SMB,136909.84,95.4,2025-09-18 12:00:00+00:00
+287,Summit Automotive Partners #287,Automotive,SMB,180796.95,93.1,2026-04-20 12:00:00+00:00
+288,Apex Aerospace Partners #288,Aerospace,SMB,163931.8,98.0,2026-01-10 12:00:00+00:00
+289,Nordic Robotics Partners #289,Robotics,SMB,131612.48,85.7,2026-08-13 12:00:00+00:00
+290,Shenzhen Industrial Partners #290,Industrial Automation,SMB,395644.33,99.1,2026-06-18 12:00:00+00:00
+291,Bavarian Consumer Partners #291,Consumer Electronics,SMB,81859.23,97.5,2025-04-27 12:00:00+00:00
+292,Pacific Clean Partners #292,Clean Energy,SMB,125952.66,94.9,2025-06-27 12:00:00+00:00
+293,Solaria Medical Partners #293,Medical Devices,SMB,28662.33,92.3,2026-04-05 12:00:00+00:00
+294,Kyoto Automotive Partners #294,Automotive,SMB,444554.19,96.9,2025-08-10 12:00:00+00:00
+295,Seoul Aerospace Partners #295,Aerospace,SMB,342930.16,97.0,2025-06-26 12:00:00+00:00
+296,Montreal Robotics Partners #296,Robotics,SMB,346332.0,86.8,2025-11-05 12:00:00+00:00
+297,Vanguard Industrial Partners #297,Industrial Automation,SMB,29647.26,96.8,2026-05-25 12:00:00+00:00
+298,Vertex Consumer Partners #298,Consumer Electronics,SMB,134487.4,91.6,2025-04-15 12:00:00+00:00
+299,Quantum Clean Partners #299,Clean Energy,SMB,77668.5,96.6,2025-10-25 12:00:00+00:00
+300,Aether Medical Partners #300,Medical Devices,SMB,361715.11,93.9,2025-11-02 12:00:00+00:00
