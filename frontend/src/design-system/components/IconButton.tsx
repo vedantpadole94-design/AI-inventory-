@@ -42,7 +42,7 @@ export const IconButton = forwardRef<HTMLButtonElement, IconButtonProps>(({
     : {
         whileHover: { scale: 1.04 },
         whileTap: { scale: 0.96 },
-        transition: { duration: durations.instant, ease: ease.soft },
+        transition: { duration: durations.fast, ease },
       };
 
   return (

@@ -12,6 +12,14 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { cn } from '@/lib/utils';
 
+export type Column<T> = {
+  key: keyof T | string;
+  header: string;
+  align?: 'left' | 'center' | 'right';
+  render?: (row: T) => React.ReactNode;
+  sortable?: boolean;
+};
+
 export const Table: React.FC<{ children: React.ReactNode; className?: string }> = ({ children, className }) => (
   <div className="data-table-wrap w-full overflow-x-auto rounded-xl border border-zinc-200/80 bg-white">
     <table className={cn("w-full text-left border-collapse text-[13px]", className)}>

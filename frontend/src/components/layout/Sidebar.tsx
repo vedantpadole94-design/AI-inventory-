@@ -65,7 +65,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
   return (
     <motion.aside
       animate={{ width: isCollapsed ? 64 : 240 }}
-      transition={{ duration: durations.normal, ease: ease.out }}
+      transition={{ duration: durations.normal, ease }}
       className="bg-surface/95 backdrop-blur-md border-r border-border-default flex flex-col justify-between select-none z-20 shrink-0 sticky top-[56px] h-[calc(100vh-56px)]"
     >
       {/* Navigation List */}
@@ -100,7 +100,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
                           layoutId="sidebarActivePill"
                           className="absolute inset-0 rounded-[8px] -z-0 border border-border-default/40 shadow-xs"
                           style={{ backgroundColor: `${item.accent}12` }}
-                          transition={{ duration: durations.fast, ease: ease.out }}
+                          transition={{ duration: durations.fast, ease }}
                         />
                       )}
                       <span

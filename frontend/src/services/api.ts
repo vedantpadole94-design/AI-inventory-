@@ -34,6 +34,21 @@ const API_BASE = (() => {
   return normalized.endsWith('/api') ? normalized : `${normalized}/api`;
 })();
 
+export const API_BASE_URL = API_BASE;
+
+type ApiUser = Omit<User, 'name'> & { name?: string };
+type ApiAuthResponse = Omit<AuthResponse, 'user'> & { user: ApiUser };
+
+const normalizeUser = (user: ApiUser): User => ({
+  ...user,
+  name: user.name ?? user.full_name,
+});
+
+const normalizeAuthResponse = (response: ApiAuthResponse): AuthResponse => ({
+  ...response,
+  user: normalizeUser(response.user),
+});
+
 async function request<T>(endpoint: string, options: RequestInit = {}): Promise<T> {
   const token = localStorage.getItem('smartprocure_token');
   const headers = new Headers(options.headers || {});
@@ -111,29 +126,29 @@ async function downloadFile(endpoint: string, fallbackFilename: string): Promise
 
 export const authApi = {
   login: (email: string, password: string) =>
-    request<AuthResponse>('/auth/login', {
+    request<ApiAuthResponse>('/auth/login', {
       method: 'POST',
       body: JSON.stringify({ email, password }),
-    }),
+    }).then(normalizeAuthResponse),
 
   logout: () => request<{ message: string }>('/auth/logout', { method: 'POST' }),
 
-  getMe: () => request<User>('/auth/me'),
+  getMe: () => request<ApiUser>('/auth/me').then(normalizeUser),
 
   getDemoAccounts: () =>
     request<{ demo_mode: boolean; disclaimer: string; accounts: DemoAccountInfo[] }>('/auth/demo-accounts'),
 
   demoLogin: (role: UserRole) =>
-    request<AuthResponse>('/auth/demo-login', {
+    request<ApiAuthResponse>('/auth/demo-login', {
       method: 'POST',
       body: JSON.stringify({ role }),
-    }),
+    }).then(normalizeAuthResponse),
 
   register: (userData: { email: string; password: string; full_name: string; role: string }) =>
-    request<User>('/auth/register', {
+    request<ApiUser>('/auth/register', {
       method: 'POST',
       body: JSON.stringify(userData),
-    }),
+    }).then(normalizeUser),
 };
 
 // ─── Dashboard Endpoints ─────────────────────────────────────────────────────
@@ -182,26 +197,28 @@ export const adminApi = {
     if (params?.role) sp.set('role', params.role);
     if (params?.is_active !== undefined) sp.set('is_active', String(params.is_active));
     const qs = sp.toString();
-    return request<User[]>(qs ? `/admin/users?${qs}` : '/admin/users');
+    return request<ApiUser[]>(qs ? `/admin/users?${qs}` : '/admin/users').then((users) =>
+      users.map(normalizeUser)
+    );
   },
 
   createUser: (payload: { email: string; password: string; full_name: string; role: UserRole }) =>
-    request<User>('/admin/users', {
+    request<ApiUser>('/admin/users', {
       method: 'POST',
       body: JSON.stringify(payload),
-    }),
+    }).then(normalizeUser),
 
   updateUser: (userId: number, payload: { full_name?: string; role?: UserRole; is_active?: boolean }) =>
-    request<User>(`/admin/users/${userId}`, {
+    request<ApiUser>(`/admin/users/${userId}`, {
       method: 'PUT',
       body: JSON.stringify(payload),
-    }),
+    }).then(normalizeUser),
 
   updateUserRole: (userId: number, role: string) =>
-    request<User>(`/admin/users/${userId}/role`, {
+    request<ApiUser>(`/admin/users/${userId}/role`, {
       method: 'PUT',
       body: JSON.stringify({ role }),
-    }),
+    }).then(normalizeUser),
 
   resetPassword: (userId: number, newPassword: string) =>
     request<{ message: string }>(`/admin/users/${userId}/reset-password`, {

@@ -81,7 +81,7 @@ export const StatCard: React.FC<StatCardProps> = ({
           strokeLinejoin="round"
           initial={{ pathLength: 0, opacity: 0 }}
           animate={{ pathLength: 1, opacity: 1 }}
-          transition={{ duration: 0.5, ease: ease.out }}
+          transition={{ duration: 0.5, ease }}
         />
       </svg>
     );

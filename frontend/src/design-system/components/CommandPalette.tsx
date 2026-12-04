@@ -90,7 +90,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: durations.fast, ease: ease.out }}
+            transition={{ duration: durations.fast, ease }}
             className="fixed inset-0 bg-stone-900/40 backdrop-blur-[4px]"
             onClick={onClose}
           />

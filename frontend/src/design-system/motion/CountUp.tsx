@@ -14,14 +14,16 @@
 // ═══════════════════════════════════════════════════════════════════
 
 import React, { useEffect, useState } from 'react';
-import { motion, useSpring, useTransform } from 'framer-motion';
+import { useSpring, useTransform } from 'framer-motion';
 
-interface CountUpProps {
-  value: number;
+export interface CountUpProps {
+  value?: number;
+  to?: number;
   duration?: number;
   prefix?: string;
   suffix?: string;
   decimals?: number;
+  formatter?: (value: number) => string;
   className?: string;
 }
 
@@ -32,13 +34,16 @@ interface CountUpProps {
  */
 export const CountUp: React.FC<CountUpProps> = ({
   value,
+  to,
   duration = 1.2,
   prefix = '',
   suffix = '',
   decimals = 0,
+  formatter,
   className = '',
 }) => {
   const [displayValue, setDisplayValue] = useState(0);
+  const targetValue = value ?? to ?? 0;
 
   const spring = useSpring(0, {
     duration: duration * 1000,
@@ -50,8 +55,8 @@ export const CountUp: React.FC<CountUpProps> = ({
   });
 
   useEffect(() => {
-    spring.set(value);
-  }, [value, spring]);
+    spring.set(targetValue);
+  }, [targetValue, spring]);
 
   useEffect(() => {
     return formatted.on("change", (latest) => {
@@ -59,10 +64,12 @@ export const CountUp: React.FC<CountUpProps> = ({
     });
   }, [formatted]);
 
-  const formattedString = new Intl.NumberFormat('en-US', {
-    minimumFractionDigits: decimals,
-    maximumFractionDigits: decimals,
-  }).format(displayValue);
+  const formattedString = formatter
+    ? formatter(displayValue)
+    : new Intl.NumberFormat('en-US', {
+        minimumFractionDigits: decimals,
+        maximumFractionDigits: decimals,
+      }).format(displayValue);
 
   return (
     <span className={`font-mono tabular-nums ${className}`}>

@@ -54,3 +54,13 @@ export const CardHeader: React.FC<{ title: string; subtitle?: string; action?: R
     {action && <div className="shrink-0">{action}</div>}
   </div>
 );
+
+export const CardBody: React.FC<{ children: React.ReactNode; className?: string }> = ({
+  children,
+  className,
+}) => <div className={cn('p-0', className)}>{children}</div>;
+
+export const CardFooter: React.FC<{ children: React.ReactNode; className?: string }> = ({
+  children,
+  className,
+}) => <div className={cn('border-t border-zinc-200/80 pt-4', className)}>{children}</div>;

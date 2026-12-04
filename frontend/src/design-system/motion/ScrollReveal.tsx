@@ -36,7 +36,7 @@ export const ScrollReveal = ({
       initial={{ opacity: 0, ...offsets[direction] }}
       whileInView={{ opacity: 1, x: 0, y: 0 }}
       viewport={{ once: true, margin: '-30px' }}
-      transition={{ duration: durations.slow, delay, ease: ease.out }}
+      transition={{ duration: durations.slow, delay, ease }}
       className={className}
       {...props}
     >

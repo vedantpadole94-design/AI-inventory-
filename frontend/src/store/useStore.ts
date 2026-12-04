@@ -15,6 +15,9 @@ interface AppState {
 }
 
 const defaultPreferences: Preferences = {
+  language: 'en',
+  notifications: true,
+  theme: 'light',
   compactMode: false,
   showTips: true,
   accentColor: '#4A90E2',

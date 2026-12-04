@@ -53,7 +53,7 @@ export const Drawer: React.FC<DrawerProps> = ({
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: durations.normal, ease: ease.out }}
+            transition={{ duration: durations.normal, ease }}
             className="fixed inset-0 bg-stone-900/35 backdrop-blur-[3px]"
             onClick={onClose}
           />

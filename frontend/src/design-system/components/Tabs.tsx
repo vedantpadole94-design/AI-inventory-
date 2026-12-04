@@ -55,7 +55,7 @@ export const Tabs: React.FC<TabsProps> = ({
                 <motion.span
                   layoutId={`active-tab-pill-${id}`}
                   className="absolute inset-0 bg-white rounded-[6px] shadow-xs border border-border-default/60 -z-0"
-                  transition={{ duration: durations.fast, ease: ease.out }}
+                  transition={{ duration: durations.fast, ease }}
                 />
               )}
               <span className="relative z-10 flex items-center gap-[6px]">
@@ -105,7 +105,7 @@ export const Tabs: React.FC<TabsProps> = ({
               <motion.span
                 layoutId={`active-tab-underline-${id}`}
                 className="absolute bottom-0 left-0 right-0 h-[2px] bg-accent-primary z-10 rounded-full"
-                transition={{ duration: durations.normal, ease: ease.out }}
+                transition={{ duration: durations.normal, ease }}
               />
             )}
           </button>

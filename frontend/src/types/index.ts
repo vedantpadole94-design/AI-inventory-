@@ -7,15 +7,48 @@
  */
 
 export type UserRole = 'OWNER' | 'MANAGER' | 'DATA_ANALYST' | 'WORKER';
+export type Language = 'en' | 'hi' | 'es';
 
 export interface User {
   id: number;
+  name: string;
   email: string;
   full_name: string;
   role: UserRole;
   is_active: boolean;
   last_login?: string | null;
   created_at?: string;
+}
+
+export interface NotificationItem {
+  id: string;
+  title: string;
+  message: string;
+  read: boolean;
+  createdAt: string;
+  type?: string;
+}
+
+export interface Preferences {
+  language: Language;
+  notifications: boolean;
+  theme: 'light' | 'dark' | 'system';
+  compactMode: boolean;
+  showTips: boolean;
+  accentColor: string;
+  enableRealtime: boolean;
+  density: 'comfortable' | 'compact';
+}
+
+export interface SupplierScorecard {
+  name: string;
+  country: string;
+  score: number;
+  quality: number;
+  delivery: number;
+  cost: number;
+  sustainability: number;
+  risk: string;
 }
 
 export interface AuthResponse {

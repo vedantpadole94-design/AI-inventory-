@@ -1,6 +1,6 @@
 import React, { useState, useMemo } from 'react';
 import { cn } from '../utils';
-import { Table, Column } from './Table';
+import type { Column } from './Table';
 import { Pagination } from './Pagination';
 import { Input } from './Input';
 import { Search } from 'lucide-react';
@@ -20,7 +20,7 @@ export interface DataTableProps<T> {
   className?: string;
 }
 
-export function DataTable<T extends Record<string, any>>({
+export function DataTable<T extends object>({
   columns,
   data,
   keyExtractor,
@@ -53,9 +53,11 @@ export function DataTable<T extends Record<string, any>>({
     }
 
     if (sortColumn) {
+      const sortKey = columns.find((column) => String(column.key) === sortColumn)?.key;
       result.sort((a, b) => {
-        const aVal = a[sortColumn];
-        const bVal = b[sortColumn];
+        if (sortKey === undefined) return 0;
+        const aVal = a[sortKey as keyof T];
+        const bVal = b[sortKey as keyof T];
         if (aVal === bVal) return 0;
         if (aVal == null) return 1;
         if (bVal == null) return -1;
@@ -111,17 +113,59 @@ export function DataTable<T extends Record<string, any>>({
         {actions && <div className="flex items-center gap-[8px]">{actions}</div>}
       </div>
 
-      <Table
-        columns={columns}
-        data={paginatedData}
-        keyExtractor={keyExtractor}
-        loading={loading}
-        sortColumn={sortColumn}
-        sortDirection={sortDirection}
-        onSort={handleSort}
-        onRowClick={onRowClick}
-        emptyState={emptyMessage}
-      />
+      <div className="data-table-wrap w-full overflow-x-auto rounded-xl border border-zinc-200/80 bg-white">
+        <table className="w-full text-left border-collapse text-[13px]">
+          <thead className="data-table-head sticky top-0 z-10 bg-zinc-50 border-b border-zinc-200/80 text-[10px] font-semibold text-zinc-500 uppercase tracking-[.08em]">
+            <tr>
+              {columns.map((column) => {
+                const key = String(column.key);
+                const isSorted = sortColumn === key;
+                return (
+                  <th
+                    key={key}
+                    scope="col"
+                    aria-sort={isSorted ? (sortDirection === 'asc' ? 'ascending' : 'descending') : undefined}
+                    onClick={column.sortable ? () => handleSort(key) : undefined}
+                    className={cn(
+                      'px-4 py-3.5 font-semibold whitespace-nowrap',
+                      column.sortable && 'cursor-pointer select-none'
+                    )}
+                    style={{ textAlign: column.align ?? 'left' }}
+                  >
+                    {column.header}
+                    {isSorted && (sortDirection === 'asc' ? ' ↑' : ' ↓')}
+                  </th>
+                );
+              })}
+            </tr>
+          </thead>
+          <tbody className="divide-y divide-zinc-100">
+            {loading ? (
+              <tr><td className="px-4 py-3.5 text-zinc-500" colSpan={columns.length}>Loading...</td></tr>
+            ) : paginatedData.length === 0 ? (
+              <tr><td className="px-4 py-3.5 text-zinc-500" colSpan={columns.length}>{emptyMessage}</td></tr>
+            ) : (
+              paginatedData.map((row) => (
+                <tr
+                  key={keyExtractor(row)}
+                  onClick={onRowClick ? () => onRowClick(row) : undefined}
+                  className={cn('hover:bg-indigo-50/40 transition-colors', onRowClick && 'cursor-pointer')}
+                >
+                  {columns.map((column) => (
+                    <td
+                      key={String(column.key)}
+                      className="px-4 py-3.5 text-zinc-700"
+                      style={{ textAlign: column.align ?? 'left' }}
+                    >
+                      {column.render ? column.render(row) : String(row[column.key as keyof T] ?? '')}
+                    </td>
+                  ))}
+                </tr>
+              ))
+            )}
+          </tbody>
+        </table>
+      </div>
 
       <Pagination
         currentPage={currentPage}
