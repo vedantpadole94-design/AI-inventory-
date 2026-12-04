@@ -1,6 +1,0 @@
-item_name,stock_level,reorder_point,unit_price,category,warehouse_location,status
-Gallium Nitride Power MOSFETs,480,150,14.50,Electronics,Warehouse A-04,In Stock
-High-Tensile Carbon Fiber Weave,95,120,85.00,Raw Materials,Warehouse B-09,Low Stock
-Industrial Cooling Glycol Drum,15,30,320.00,Chemicals,Hazmat Bay 3,Reorder Required
-Corrugated Heavy-Duty Shipping Boxes,3500,2000,4.20,Packaging,Warehouse D-02,In Stock
-Precision Planetary Gearbox,65,40,480.00,Mechanical,Warehouse C-01,In Stock

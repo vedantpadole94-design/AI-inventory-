@@ -1,6 +1,0 @@
-name,country_code,industry,tier,quality_score,delivery_score,risk_level,spend_usd,lead_time_days,status,contact_email
-Kyoto Precision Robotics,JP,Mechanical,Tier 1,98.4,96.1,Low,540000.0,15,Active,sales@kyotorobotics.co.jp
-SingaChem Polymers,SG,Chemicals,Tier 2,91.2,88.4,Medium,290000.0,18,Active,orders@singachem.com.sg
-Valencian Glass & Ceramics,ES,Packaging,Tier 2,89.0,85.2,Low,180000.0,22,Active,export@valenciaceramics.es
-Seoul Nano-Displays Corp,KR,Electronics,Tier 1,97.6,95.0,Low,720000.0,14,Active,contact@seoulnanodisplays.kr
-Montreal Aerospace Alloys,CA,Raw Materials,Tier 1,99.0,97.2,Low,810000.0,12,Active,contracts@montrealalloys.ca
